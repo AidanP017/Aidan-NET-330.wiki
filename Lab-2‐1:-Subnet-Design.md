@@ -66,7 +66,12 @@ After connecting the edge-layer switches on port FastEthernet0/1 to the distribu
 ![image](https://github.com/user-attachments/assets/d9cc60bd-896f-437f-84b1-99431320d716)
 
 ## Enabling Routing
+Using the East-Core-Switch-01 switch as the router, multi-layer routing was enabled and the VLANs were added to the CLI. The latter task was accomplished by assigning the default gateway and subnet mask as the router address associated with each VLAN. 
 
 ![image](https://github.com/user-attachments/assets/582be6ef-0a2e-4697-89ad-64412d2158a0)
 
 ![image](https://github.com/user-attachments/assets/105a1990-53e3-48cd-a21a-89424a47ded1)
+
+When this is accomplished, it will now be possible to ping between two systems that are on different VLANs in EAST.
+
+![image](https://github.com/user-attachments/assets/3fdc0421-4006-446e-a7b9-23610db1a880)
