@@ -7,6 +7,7 @@ To start, the following table was created to specify VLANs, hosts, and network i
 ![image](https://github.com/user-attachments/assets/054b9e41-7f11-40bd-99f9-421be2f35688)
 ***
 # Network Build
+## Switch Configurations
 Next, the VLANs were added to the VLAN database and configured onto the edge-layer switches. The four switches were configured like so:
 
 ![image](https://github.com/user-attachments/assets/d5f2a4ff-2930-4bb2-94fc-f54b94eae68e)
