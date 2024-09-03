@@ -64,3 +64,9 @@ Lastly, the trunk ports were configured for the edge-layer switches to FastEther
 After connecting the edge-layer switches on port FastEthernet0/1 to the distribution-layer switches on ports FastEthernet0/1 and 0/2 using cross-over cables, it should now be possible to ping between two systems on the same VLAN despite being connected to different switches.
 
 ![image](https://github.com/user-attachments/assets/d9cc60bd-896f-437f-84b1-99431320d716)
+
+## Enabling Routing
+
+![image](https://github.com/user-attachments/assets/582be6ef-0a2e-4697-89ad-64412d2158a0)
+
+![image](https://github.com/user-attachments/assets/105a1990-53e3-48cd-a21a-89424a47ded1)
