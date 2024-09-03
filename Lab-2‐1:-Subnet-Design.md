@@ -72,6 +72,10 @@ Using the East-Core-Switch-01 switch as the router, multi-layer routing was enab
 
 ![image](https://github.com/user-attachments/assets/105a1990-53e3-48cd-a21a-89424a47ded1)
 
+**Note**: When typing in the CLI, using the command ```ip routing``` in _(config)_ will allow the user to enable routing on multi-layer switches. In addition, typing in the name of a VLAN such as ```interface vlan 100``` in _(config)_ and typing in the router address associated with said VLAN such as ```ip address 10.17.11.7 255.255.255.0``` in _(config-if)_ will allow the user to enter the configuration mode for the specified VLAN interface as well as set the IP information for the VLAN, respectively.
+
 When this is accomplished, it will now be possible to ping between two systems that are on different VLANs in EAST.
 
 ![image](https://github.com/user-attachments/assets/3fdc0421-4006-446e-a7b9-23610db1a880)
+
+## 
