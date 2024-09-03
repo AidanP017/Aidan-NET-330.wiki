@@ -37,3 +37,6 @@ And the StuLab2 network (VLAN 140) was assigned as 10.17.12.64/26 with an IP of 
 
 ![image](https://github.com/user-attachments/assets/c299b137-bba8-42be-92d5-921fc0ffecd6)
 
+After physically connected the devices to the switches, devices on the same VLAN and switch should be able to be pinged but not different switches or VLANs.
+
+![image](https://github.com/user-attachments/assets/d8e8dd6d-4868-4e35-8a4a-7cfaee08fd30)
