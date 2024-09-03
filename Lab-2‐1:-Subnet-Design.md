@@ -78,4 +78,13 @@ When this is accomplished, it will now be possible to ping between two systems t
 
 ![image](https://github.com/user-attachments/assets/3fdc0421-4006-446e-a7b9-23610db1a880)
 
-## 
+## East-West Trunk Configuration
+Finally, the GigabitEthernet0/1 ports on the East and West core switches were configured as trunk ports and connected using cross-over cables.
+
+![image](https://github.com/user-attachments/assets/08017847-9311-474b-b180-b8cfd06dfc61)
+
+![image](https://github.com/user-attachments/assets/a1cb69e8-1c0b-4df6-a83d-3bf349bdaa6b)
+
+Once configured and connected, all devices should now be able to be pinged across the network regardless of the associated VLAN.
+
+![image](https://github.com/user-attachments/assets/a2f8951c-0cb7-4002-b6b5-573e3fe589f8)
