@@ -48,8 +48,16 @@ Next, the four VLANs were added to the VLAN database on the distribution-layer s
 
 ![image](https://github.com/user-attachments/assets/baa87aaa-ae5b-4dd7-93ae-e7997841aaa0)
 
-Then, the FastEthernet0/1 ports were configured as trunk ports for both of the switches.
+Then, the FastEthernet0/1 and 0/2 ports were configured as trunk ports for both of the switches. The screenshots below show this for the 0/1 port on the East-Core-Switch-01 switch and the 0/2 port on the West-Core-Switch-01, respectively.
 
 ![image](https://github.com/user-attachments/assets/db222d86-4cee-491d-aeae-fd04cf80a0df)
 
-![image](https://github.com/user-attachments/assets/ca75a3da-a52e-4e2e-942a-d171cfcfc601)
+![image](https://github.com/user-attachments/assets/a89bb3e8-5ee7-4cf5-9fc7-423c6b269922)
+
+Lastly, the trunk ports were configured for the edge-layer switches to FastEthernet0/1. The screenshots below show this for the East-Edge-01 switch and West-Edge-02 switch.
+
+![image](https://github.com/user-attachments/assets/05d89e00-df2b-424a-93d0-f6981639c71d)
+
+![image](https://github.com/user-attachments/assets/fe6cc1fc-1eb7-4a17-91b9-a524155819ae)
+
+## Connecting Edge-Layer Switches to Distribution-Layer Switches
