@@ -19,3 +19,5 @@ Next, the VLANs were added to the VLAN database and configured onto the edge-lay
 ![image](https://github.com/user-attachments/assets/c48d2554-e84b-4374-a666-554d785593ef)
 
 **Note**: In the config terminal for the switches, using commands such as ```interface range FastEthernet 0/x-y``` in _(config)_ and ```switchport access vlan x``` in _(config-if-range)_ will be useful and more efficient by allowing the user to configure multiple ports at a time and define the VLAN for all ports that are in the range, respectively.
+
+## End User Device Configurations
