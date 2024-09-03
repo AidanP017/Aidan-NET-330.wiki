@@ -16,3 +16,5 @@ Next, the VLANs were added to the VLAN database and configured onto the edge-lay
 ![image](https://github.com/user-attachments/assets/02eb7ca9-1a1f-4971-89ef-fdc21b63ad91)
 
 ![image](https://github.com/user-attachments/assets/c48d2554-e84b-4374-a666-554d785593ef)
+
+***Note***: 
