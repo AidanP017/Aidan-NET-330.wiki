@@ -37,6 +37,19 @@ And the StuLab2 network (VLAN 140) was assigned as 10.17.12.64/26 with an IP of 
 
 ![image](https://github.com/user-attachments/assets/c299b137-bba8-42be-92d5-921fc0ffecd6)
 
-After physically connected the devices to the switches, devices on the same VLAN and switch should be able to be pinged but not different switches or VLANs.
+After physically connecting the devices to the switches, devices on the same VLAN and switch should be able to be pinged but not different switches or VLANs.
 
 ![image](https://github.com/user-attachments/assets/d8e8dd6d-4868-4e35-8a4a-7cfaee08fd30)
+
+## Trunk Configurations
+Next, the four VLANs were added to the VLAN database on the distribution-layer switches.
+
+![image](https://github.com/user-attachments/assets/66366bcf-d82b-4e80-aa60-17f8953582d2)
+
+![image](https://github.com/user-attachments/assets/baa87aaa-ae5b-4dd7-93ae-e7997841aaa0)
+
+Then, the FastEthernet0/1 ports were configured as trunk ports for both of the switches.
+
+![image](https://github.com/user-attachments/assets/db222d86-4cee-491d-aeae-fd04cf80a0df)
+
+![image](https://github.com/user-attachments/assets/ca75a3da-a52e-4e2e-942a-d171cfcfc601)
