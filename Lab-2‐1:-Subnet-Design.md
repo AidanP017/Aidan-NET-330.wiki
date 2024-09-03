@@ -21,3 +21,19 @@ Next, the VLANs were added to the VLAN database and configured onto the edge-lay
 **Note**: In the config terminal for the switches, using commands such as ```interface range FastEthernet 0/x-y``` in _(config)_ and ```switchport access vlan x``` in _(config-if-range)_ will be useful and more efficient by allowing the user to configure multiple ports at a time and define the VLAN for all ports that are in the range, respectively.
 
 ## End User Device Configurations
+Then, the end user devices were configured with the appropriate IP information and connected to the correct ports to ensure connectivity. The FacStaff network (VLAN 100) was assigned as 10.17.11.0/24 with IPs ranging from 10.17.11.1-6 and a default gateway of 10.17.11.7.
+
+![image](https://github.com/user-attachments/assets/1f4e33de-eb2f-4a3e-bda4-3837e4269177)
+
+The Student network (VLAN 110) was assigned as 10.17.8.0/23 with IPs ranging from 10.17.11.1-6 and a default gateway of 10.17.8.7.
+
+![image](https://github.com/user-attachments/assets/cb76d57f-6ac2-4afa-9bc2-fef6a73cbad5)
+
+The StuLab1 network (VLAN 130) was assigned as 10.17.12.0/26 with IPs ranging from 10.17.12.1-2 and a default gateway of 10.17.12.3.
+
+![image](https://github.com/user-attachments/assets/7ab33fc6-d430-4479-ad1e-285b167d0fb6)
+
+And the StuLab2 network (VLAN 140) was assigned as 10.17.12.64/26 with an IP of 10.17.12.65 and a default gateway of 10.17.12.66.
+
+![image](https://github.com/user-attachments/assets/c299b137-bba8-42be-92d5-921fc0ffecd6)
+
