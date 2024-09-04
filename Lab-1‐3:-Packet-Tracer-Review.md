@@ -25,3 +25,10 @@ To ensure that proper connectivity was established, the Skiff server was pinged 
 ![image](https://github.com/user-attachments/assets/c726ce68-de3e-4dda-aa44-c4bca6488e51)
 ***
 ### Traffic Analysis
+To better understand how packet traffic operates across the network, we analyzed the traffic in simulation mode that was initiated by sending a request from the Foster laptop's web browser to the IP address of the Skiff server.
+
+![image](https://github.com/user-attachments/assets/7d0a150d-cf93-4e7e-b82d-7d01703a6c50)
+
+Using the simulation mode controls, packets were monitored hop by hop across the network. Afterward, we located an HTTP packet that arrived at the Skiff server and viewed its contents.
+
+![image](https://github.com/user-attachments/assets/c61d9afe-2506-4c0d-84e0-7f08ad165856)
