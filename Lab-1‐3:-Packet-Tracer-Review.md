@@ -32,3 +32,12 @@ To better understand how packet traffic operates across the network, we analyzed
 Using the simulation mode controls, packets were monitored hop by hop across the network. Afterward, we located an HTTP packet that arrived at the Skiff server and viewed its contents.
 
 ![image](https://github.com/user-attachments/assets/c61d9afe-2506-4c0d-84e0-7f08ad165856)
+***
+### Saving Router Configurations
+The last practice that was reviewed was saving the existing router configurations in the event that the router was disabled.
+
+Back in real-time mode, we navigated to the Config tab for the CNCS router and saved the NVRAM.
+
+![image](https://github.com/user-attachments/assets/f7f85a96-5786-45d7-a4ac-8d62736b69ce)
+
+After restarting the router in the Physical tab, we fast forwarded the network to reestablish the links and checked the router configurations to verify that the IP information was still there.
