@@ -6,8 +6,9 @@ To start, we enabled and configured DHCP on the distribution-layer server (Servi
 
 ![image](https://github.com/user-attachments/assets/bf536788-5c94-4fc4-822b-788e07a23d1c)
 
-Pools for each VLAN from Lab 2-1 were created and added to the DHCP server.
+Pools for each VLAN from Lab 2-1 were created and added to the DHCP server. Each pool was given a name that corresponded to the VLAN interfaces, the default gateway that matched each VLAN's router address, a start IP address that reflected each VLAN's IP address but with a different ending octet (.20 and .100 octets were used for this lab), the subnet mask that matched each VLAN, and the maximum number of users associated with each VLAN given the subnet mask. Two of the remaining fields (DNS and TFTP) were left at 0.0.0.0 and not given any values. An example of one of these pools and the complete pool for the VLANs are shown below.
 
+![image](https://github.com/user-attachments/assets/3cf09733-a061-4542-8293-4245b0379770)
 ![image](https://github.com/user-attachments/assets/2bd81200-6e5b-4c72-a65a-a51af3078c0b)
 
 Then, we added a workstation and connected it to FastEthernet0/4 of East-Core-Switch-01 and made sure this port was an access port on VLAN 1. The workstation should be able to request and receive an IP address from the DHCP server by going to Desktop > IP Configuration > DHCP in the workstation's settings. Similarly, you can run the command ```ipconfig /renew``` from the East-Core-Switch-01 command line to perform the same action.
