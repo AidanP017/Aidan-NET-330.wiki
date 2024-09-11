@@ -20,6 +20,8 @@ In order to get DHCP broadcasts from the VLANs (100, 110, 130, 140), we needed t
 
 On the switch CLI, go into the interface configuration for each VLAN and enter the command ```ip helper-address <IP address of DHCP server>```
 
+In this case, the IP address of the DHCP server was 10.17.10.2.
+
 ![image](https://github.com/user-attachments/assets/42ab639f-083b-4c14-8b95-27972087fdd2)
 ***
 # Configuring The Clients to Use DHCP
