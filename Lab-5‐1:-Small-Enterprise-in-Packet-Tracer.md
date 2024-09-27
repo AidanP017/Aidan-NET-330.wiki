@@ -29,6 +29,8 @@ Then we enabled routing and added the IP addresses to the VLAN interfaces.
 
 ![{8F6A6C36-3D10-4785-B6C5-481EAD1F7648}](https://github.com/user-attachments/assets/6555dc14-eae6-49be-b010-0fba508d4935)
 
+![{EB30D619-D3D1-4E35-B825-D4993BAEE89A}](https://github.com/user-attachments/assets/09187896-abb1-46ef-80a1-17e53d036194)
+
 Finally, we configured the ports connecting to the Core switches as trunk ports.
 
 ![{22D1E9BD-6B9F-4A89-8FB6-D527D90D7C4D}](https://github.com/user-attachments/assets/626f8ec0-7268-4865-883f-2366e4c90ffb)
