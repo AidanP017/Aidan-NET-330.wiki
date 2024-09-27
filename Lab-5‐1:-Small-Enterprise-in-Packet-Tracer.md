@@ -10,9 +10,33 @@ In Packet Tracer, navigate to **Options > Preferences > Miscellaneous** and set 
 
 Then save your workspace before starting Auto File Backup.
 ***
-# Design
+# Network Design
 In the case of this lab, the following subnet table was created to outline the configurations for the network.
 
 ![{BEDCB7D2-547A-4474-908F-05E7227734A8}](https://github.com/user-attachments/assets/c54187ab-9e1c-43db-8ada-7756e9e0e6db)
 
 Then we designed this network in Packet Tracer.
+
+![{D806C917-BE0B-46E8-AA7D-D3C7BA6BB88D}](https://github.com/user-attachments/assets/640dbf2e-924c-497d-9655-49a14bc7f61b)
+***
+# Network Build
+Next, we built the network by first configuring the hospital router. The VLANs were established to start.
+
+![{ED0454B8-2488-40B5-BD8F-D9BC285748BA}](https://github.com/user-attachments/assets/ebd72e63-3de4-498d-9a1d-36c62d38477c)
+
+Then we enabled routing and added the IP addresses to the VLAN interfaces.
+
+![{8F6A6C36-3D10-4785-B6C5-481EAD1F7648}](https://github.com/user-attachments/assets/6555dc14-eae6-49be-b010-0fba508d4935)
+
+Finally, we configured the ports connecting to the Core switches as trunk ports.
+
+![{22D1E9BD-6B9F-4A89-8FB6-D527D90D7C4D}](https://github.com/user-attachments/assets/626f8ec0-7268-4865-883f-2366e4c90ffb)
+***
+Next, we configured the North Wing Core switch by first adding the VLANs.
+
+![{3BC898C6-9075-4744-99BF-D9BF02C44F81}](https://github.com/user-attachments/assets/0dd3d1a0-50da-4225-a123-4f9baf971dcd)
+
+Then, we configured the trunk ports connected to the router and the North Wing Edge switch.
+
+![{89DEE7EC-F765-4984-A9D3-46734F5AE629}](https://github.com/user-attachments/assets/7db3c13d-0924-44ab-a009-6febdfa9b296)
+***
