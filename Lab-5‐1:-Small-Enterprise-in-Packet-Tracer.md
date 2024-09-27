@@ -46,8 +46,8 @@ Then we configured the North Wing Edge switch by also first adding the VLANs.
 
 ![{381A045A-02A5-4D6F-AD65-3D52ABD5B409}](https://github.com/user-attachments/assets/e51374ea-9f62-4e66-94ab-5b33505c6a5e)
 
-Next, we assigned 6 ports to the Clinic VLAN, 4 ports to the Visitor VLAN, and 6 ports to the Office VLAN.
+Next, we assigned 6 ports to the Clinic VLAN, 4 ports to the Visitor VLAN, and 6 ports to the Office VLAN. Finally, we configured the trunk port connected to the North Wing Core switch on FastEthernet0/1.
 
 ![{DE490580-F7A0-4E8A-B690-FE5321836B38}](https://github.com/user-attachments/assets/816434d2-1299-42bf-8dc3-8029ef85cb27)
 
-##
+## Data Center
