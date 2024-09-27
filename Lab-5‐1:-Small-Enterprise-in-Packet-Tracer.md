@@ -84,6 +84,6 @@ If configured successfully, a client connected to the router should be able to r
 
 
 ## Troubleshooting
-There was an issue with vlan 1 being turned off which was preventing IP addresses from being assigned to clients using DHCP. By running the following command in the router CLI, I was able to enable vlan 1 and now obtain IP addresses via DHCP.
+There was an issue with vlan 1 being turned off which was preventing IP addresses from being assigned to clients using DHCP. By running the following commands in the router CLI, I was able to enable vlan 1 and properly obtain IP addresses via DHCP.
 
 ![{349536BE-42FA-4858-BADF-BA0F509D263D}](https://github.com/user-attachments/assets/d6b1bb0d-b2b0-46be-b418-3893a5610710)
