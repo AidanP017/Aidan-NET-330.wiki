@@ -70,9 +70,9 @@ Then we connected the server to the Data Center Core switch.
 
 ![{1A51C322-63B4-4C5A-A7DD-2837736E9BA4}](https://github.com/user-attachments/assets/30aecb2c-c37a-4eec-bb67-5cddc1f9fba1)
 
-Lastly, we enabled DHCP on the router and assigned an IP helper address.
+Lastly, we enabled DHCP on the router and assigned the IP helper address for each VLAN. In this case, the IP address of the DHCP server was 10.21.7.2.
 
-![{3729462C-1DE5-4F9D-A330-0E401FA6CD02}](https://github.com/user-attachments/assets/bdef65e6-d515-4304-9f40-54afde383177)
+![{EFB42443-1AA0-49BB-AC74-BEDACCAF540F}](https://github.com/user-attachments/assets/cebb82bf-f8b8-484f-8da5-0693f830e073)
 
 If configured successfully, a client connected to the router should be able to request a proper DHCP address.
 
