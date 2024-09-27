@@ -20,6 +20,7 @@ Then we designed this network in Packet Tracer.
 ![{D806C917-BE0B-46E8-AA7D-D3C7BA6BB88D}](https://github.com/user-attachments/assets/640dbf2e-924c-497d-9655-49a14bc7f61b)
 ***
 # Network Build
+## Hospital Router
 Next, we built the network by first configuring the hospital router. The VLANs were established to start.
 
 ![{ED0454B8-2488-40B5-BD8F-D9BC285748BA}](https://github.com/user-attachments/assets/ebd72e63-3de4-498d-9a1d-36c62d38477c)
@@ -31,7 +32,8 @@ Then we enabled routing and added the IP addresses to the VLAN interfaces.
 Finally, we configured the ports connecting to the Core switches as trunk ports.
 
 ![{22D1E9BD-6B9F-4A89-8FB6-D527D90D7C4D}](https://github.com/user-attachments/assets/626f8ec0-7268-4865-883f-2366e4c90ffb)
-***
+
+## North Wing
 Next, we configured the North Wing Core switch by first adding the VLANs.
 
 ![{3BC898C6-9075-4744-99BF-D9BF02C44F81}](https://github.com/user-attachments/assets/0dd3d1a0-50da-4225-a123-4f9baf971dcd)
@@ -39,4 +41,13 @@ Next, we configured the North Wing Core switch by first adding the VLANs.
 Then, we configured the trunk ports connected to the router and the North Wing Edge switch.
 
 ![{89DEE7EC-F765-4984-A9D3-46734F5AE629}](https://github.com/user-attachments/assets/7db3c13d-0924-44ab-a009-6febdfa9b296)
-***
+
+Then we configured the North Wing Edge switch by also first adding the VLANs.
+
+![{381A045A-02A5-4D6F-AD65-3D52ABD5B409}](https://github.com/user-attachments/assets/e51374ea-9f62-4e66-94ab-5b33505c6a5e)
+
+Next, we assigned 6 ports to the Clinic VLAN, 4 ports to the Visitor VLAN, and 6 ports to the Office VLAN.
+
+![{DE490580-F7A0-4E8A-B690-FE5321836B38}](https://github.com/user-attachments/assets/816434d2-1299-42bf-8dc3-8029ef85cb27)
+
+##
