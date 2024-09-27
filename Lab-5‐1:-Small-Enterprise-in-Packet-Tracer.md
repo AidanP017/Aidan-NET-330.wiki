@@ -74,5 +74,8 @@ Lastly, we enabled DHCP on the router and assigned an IP helper address.
 
 ![{3729462C-1DE5-4F9D-A330-0E401FA6CD02}](https://github.com/user-attachments/assets/bdef65e6-d515-4304-9f40-54afde383177)
 
-If configured successfully, clients should be able to request a proper DHCP address.
+If configured successfully, a client connected to the router should be able to request a proper DHCP address.
 
+![{BE959D99-8DA4-4E11-800A-50E21BECB417}](https://github.com/user-attachments/assets/73319ced-a617-4b2e-9936-52c656da476e)
+
+## South Wing
