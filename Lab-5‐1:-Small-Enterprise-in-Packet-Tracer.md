@@ -17,7 +17,7 @@ In the case of this lab, the following subnet table was created to outline the c
 
 Then we designed this network in Packet Tracer.
 
-![{213D79C1-ACA6-4D2D-A2D9-1B3D88837E49}](https://github.com/user-attachments/assets/d7dc7b6c-47f6-4def-9c36-5ec75f83ff10)
+![{DB2AEFE4-B522-4E95-AC7C-43BFF515A824}](https://github.com/user-attachments/assets/3c4b45cd-6d52-42a6-9d68-a80b48043638)
 ***
 # Network Build
 ## Hospital Router
@@ -68,5 +68,11 @@ We also created DHCP pools for the client VLANs (Clinic, Visitor, and Office).
 
 Then we connected the server to the Data Center Core switch.
 
-![{31FA17DE-99BE-4BBF-9EC7-48A6DC7BA643}](https://github.com/user-attachments/assets/b889bbcd-ae9a-4c1a-b69d-ef80c1495728)
+![{1A51C322-63B4-4C5A-A7DD-2837736E9BA4}](https://github.com/user-attachments/assets/30aecb2c-c37a-4eec-bb67-5cddc1f9fba1)
+
+Lastly, we enabled DHCP on the router and assigned an IP helper address.
+
+![{3729462C-1DE5-4F9D-A330-0E401FA6CD02}](https://github.com/user-attachments/assets/bdef65e6-d515-4304-9f40-54afde383177)
+
+If configured successfully, clients should be able to request a proper DHCP address.
 
