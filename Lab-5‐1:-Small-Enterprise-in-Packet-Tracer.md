@@ -60,11 +60,11 @@ For the Data Center Core switch, only VLAN 1 was used to minimize configurations
 ## DHCP Server
 The next step was to configure the DHCP server. First, the proper address was assigned in relation to the default VLAN.
 
-![{1B22881C-EC94-487D-A8E8-B958C6B40F4E}](https://github.com/user-attachments/assets/e298561c-1afa-4898-9cee-85dcd8a84cf6)
+![{09E920DC-565E-44C5-A6C0-123B047AB1F9}](https://github.com/user-attachments/assets/8815f7d3-7940-4140-8f21-d130f81954d9)
 
 We also created DHCP pools for the client VLANs (Clinic, Visitor, Office, and Counseling).
 
-![{E88C54E6-4982-447D-9306-B260CF71D89F}](https://github.com/user-attachments/assets/4905e4eb-42f1-42af-b470-eadeb03b5301)
+![{498CF8A9-C5B5-4E82-A710-CA3F7DF9BA18}](https://github.com/user-attachments/assets/b1eeeb7a-9683-424a-9edf-09644417d21e)
 
 Then we connected the server to the Data Center Core switch.
 
@@ -76,6 +76,6 @@ Lastly, we enabled DHCP on the router and assigned an IP helper address.
 
 If configured successfully, a client connected to the router should be able to request a proper DHCP address.
 
-![{BE959D99-8DA4-4E11-800A-50E21BECB417}](https://github.com/user-attachments/assets/73319ced-a617-4b2e-9936-52c656da476e)
+![{69D3730A-E3BC-47DD-8A3F-26E75F3E01BC}](https://github.com/user-attachments/assets/be6d9694-7ab6-45e3-868d-22043aaaca71)
 
 ## South Wing
