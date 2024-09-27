@@ -17,7 +17,7 @@ In the case of this lab, the following subnet table was created to outline the c
 
 Then we designed this network in Packet Tracer.
 
-![{D806C917-BE0B-46E8-AA7D-D3C7BA6BB88D}](https://github.com/user-attachments/assets/640dbf2e-924c-497d-9655-49a14bc7f61b)
+![{213D79C1-ACA6-4D2D-A2D9-1B3D88837E49}](https://github.com/user-attachments/assets/d7dc7b6c-47f6-4def-9c36-5ec75f83ff10)
 ***
 # Network Build
 ## Hospital Router
@@ -58,3 +58,15 @@ For the Data Center Core switch, only VLAN 1 was used to minimize configurations
 ![{D05601F1-3BC5-40E6-AC86-7EC4BC105F0A}](https://github.com/user-attachments/assets/764369a3-3f56-4568-b214-76232949cd49)
 
 ## DHCP Server
+The next step was to configure the DHCP server. First, the proper address was assigned in relation to the default VLAN (the last octet was also changed to 100).
+
+![{1B22881C-EC94-487D-A8E8-B958C6B40F4E}](https://github.com/user-attachments/assets/e298561c-1afa-4898-9cee-85dcd8a84cf6)
+
+We also created DHCP pools for the client VLANs (Clinic, Visitor, and Office).
+
+![{0C00EA60-EB6F-4E72-A16F-568A1A7C36E3}](https://github.com/user-attachments/assets/07bb2072-6a8b-4de2-8fe5-b6ee8ed9708e)
+
+Then we connected the server to the Data Center Core switch.
+
+![{31FA17DE-99BE-4BBF-9EC7-48A6DC7BA643}](https://github.com/user-attachments/assets/b889bbcd-ae9a-4c1a-b69d-ef80c1495728)
+
