@@ -29,8 +29,6 @@ Then we enabled routing and added the IP addresses to the VLAN interfaces.
 
 ![{8F6A6C36-3D10-4785-B6C5-481EAD1F7648}](https://github.com/user-attachments/assets/6555dc14-eae6-49be-b010-0fba508d4935)
 
-![{EB30D619-D3D1-4E35-B825-D4993BAEE89A}](https://github.com/user-attachments/assets/09187896-abb1-46ef-80a1-17e53d036194)
-
 Finally, we configured the ports connecting to the Core switches as trunk ports.
 
 ![{22D1E9BD-6B9F-4A89-8FB6-D527D90D7C4D}](https://github.com/user-attachments/assets/626f8ec0-7268-4865-883f-2366e4c90ffb)
@@ -60,13 +58,13 @@ For the Data Center Core switch, only VLAN 1 was used to minimize configurations
 ![{D05601F1-3BC5-40E6-AC86-7EC4BC105F0A}](https://github.com/user-attachments/assets/764369a3-3f56-4568-b214-76232949cd49)
 
 ## DHCP Server
-The next step was to configure the DHCP server. First, the proper address was assigned in relation to the default VLAN (the last octet was also changed to 100).
+The next step was to configure the DHCP server. First, the proper address was assigned in relation to the default VLAN.
 
 ![{1B22881C-EC94-487D-A8E8-B958C6B40F4E}](https://github.com/user-attachments/assets/e298561c-1afa-4898-9cee-85dcd8a84cf6)
 
-We also created DHCP pools for the client VLANs (Clinic, Visitor, and Office).
+We also created DHCP pools for the client VLANs (Clinic, Visitor, Office, and Counseling).
 
-![{0C00EA60-EB6F-4E72-A16F-568A1A7C36E3}](https://github.com/user-attachments/assets/07bb2072-6a8b-4de2-8fe5-b6ee8ed9708e)
+![{E88C54E6-4982-447D-9306-B260CF71D89F}](https://github.com/user-attachments/assets/4905e4eb-42f1-42af-b470-eadeb03b5301)
 
 Then we connected the server to the Data Center Core switch.
 
