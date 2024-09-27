@@ -76,6 +76,12 @@ Lastly, we enabled DHCP on the router and assigned the IP helper address for eac
 
 If configured successfully, a client connected to the router should be able to request a proper DHCP address.
 
-![{69D3730A-E3BC-47DD-8A3F-26E75F3E01BC}](https://github.com/user-attachments/assets/be6d9694-7ab6-45e3-868d-22043aaaca71)
+![{32BFA62B-4A88-46AD-AB4A-E7E3D05DB2F7}](https://github.com/user-attachments/assets/fb5876da-98a0-40f9-835a-c1d709d4d17c)
 
 ## South Wing
+
+
+
+
+## Troubleshooting
+![{349536BE-42FA-4858-BADF-BA0F509D263D}](https://github.com/user-attachments/assets/d6b1bb0d-b2b0-46be-b418-3893a5610710)
