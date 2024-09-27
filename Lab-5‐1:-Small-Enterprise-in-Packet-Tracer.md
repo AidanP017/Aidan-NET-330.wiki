@@ -51,3 +51,10 @@ Next, we assigned 6 ports to the Clinic VLAN, 4 ports to the Visitor VLAN, and 6
 ![{DE490580-F7A0-4E8A-B690-FE5321836B38}](https://github.com/user-attachments/assets/816434d2-1299-42bf-8dc3-8029ef85cb27)
 
 ## Data Center
+For the Data Center Core switch, only VLAN 1 was used to minimize configurations. Then the switch was connected to the router as an access port for VLAN 1. The first screenshot shows the switch's port connected to the router, while the second screenshot shows the router's port connected to the switch on FastEthernet0/2.
+
+![{ED4101C3-AE98-42D4-881C-4E66D42F9359}](https://github.com/user-attachments/assets/1309be76-d32c-4899-ae1d-1bdf99c79509)
+
+![{D05601F1-3BC5-40E6-AC86-7EC4BC105F0A}](https://github.com/user-attachments/assets/764369a3-3f56-4568-b214-76232949cd49)
+
+## DHCP Server
