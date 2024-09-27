@@ -74,12 +74,17 @@ Lastly, we enabled DHCP on the router and assigned the IP helper address for eac
 
 ![{EFB42443-1AA0-49BB-AC74-BEDACCAF540F}](https://github.com/user-attachments/assets/cebb82bf-f8b8-484f-8da5-0693f830e073)
 
-If configured successfully, a client connected to the router should be able to request a proper DHCP address.
+If configured successfully, a client connected to the router should be able to request a proper DHCP address. The screenshot below shows a client assigned to the Clinic VLAN.
 
-![{32BFA62B-4A88-46AD-AB4A-E7E3D05DB2F7}](https://github.com/user-attachments/assets/fb5876da-98a0-40f9-835a-c1d709d4d17c)
+![{B66007A6-08CB-466C-8875-E645905FB460}](https://github.com/user-attachments/assets/63c06646-b58f-4943-9e53-8c069554ba90)
+
+To further test connectivity, another client was added to the North Wing Edge switch on a port that was assigned to the Visitor VLAN. The screenshots below show the Visitor client requesting a proper DHCP address and pinging with the Clinic client.
+
+![{63893CEE-BA00-455F-9207-C916748A0A38}](https://github.com/user-attachments/assets/1a310cd4-0d8b-42bf-8c59-fed5076db523)
+![{AAEBAAA5-3AA7-4910-80F5-96DA3D2E8706}](https://github.com/user-attachments/assets/616418fe-0c9a-4007-b84b-8e7c61cecde5)
 
 ## South Wing
-
+South Wing
 
 
 
