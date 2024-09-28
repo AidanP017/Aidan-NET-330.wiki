@@ -138,8 +138,10 @@ If configured correctly, both workstations should be able to request DHCP addres
 ![{DCF4A6CC-7E4E-40D2-BE4F-410B2CE16101}](https://github.com/user-attachments/assets/794c0fad-2867-4a6f-85b0-a93388863be7)
 ![{BB2E5874-6B72-42E6-99C4-AB621B0B79B7}](https://github.com/user-attachments/assets/679fc9c3-ed4a-4a21-bd52-c6d2f6d4339f)
 
-
-## Troubleshooting
-There was an issue with vlan 1 being turned off which was preventing IP addresses from being assigned to clients using DHCP. By running the following commands in the router CLI, I was able to enable vlan 1 and properly obtain IP addresses via DHCP.
+### Completed Workspace
+![{B5150C22-6F91-4314-995A-0234509040C6}](https://github.com/user-attachments/assets/0905a8af-9560-447f-b3ef-37eb2fd05252)
+***
+### Troubleshooting
+There was an issue with the default vlan 1 being turned off which was preventing IP addresses from being assigned to clients using DHCP. By running the following commands in the router CLI, I was able to enable vlan 1 and properly obtain IP addresses using DHCP.
 
 ![{349536BE-42FA-4858-BADF-BA0F509D263D}](https://github.com/user-attachments/assets/d6b1bb0d-b2b0-46be-b418-3893a5610710)
