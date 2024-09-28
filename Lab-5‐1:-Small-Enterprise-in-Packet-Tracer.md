@@ -87,10 +87,20 @@ To further test connectivity, another client was added to the North Wing Edge sw
 For the South Wing equipment, the same processes for all of the [North Wing](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-5%E2%80%901:-Small-Enterprise-in-Packet-Tracer#north-wing) equipment were repeated.
 * Adding the VLANs.
 * Configuring the trunk ports to connect to the router and Edge switch.
+* Assigning 6 ports to the Clinic VLAN.
+* Assigning 4 ports to the Visitor VLAN.
+* Assigning 6 ports to the Office VLAN.
+* Configuring the trunk port to connect to the Core switch.
 
 To test connectivity, the Clinic-01 workstation from the North Wing pinged the Clinic-07 workstation from the South Wing and vise versa, both of which were assigned to vlan 10.
 
 ![{B5EE8F56-BAD7-484F-9321-343FC8AD174C}](https://github.com/user-attachments/assets/29e10903-d0e9-4240-86df-76e91d185e43)
+
+Here is a glimpse of the appearance of the network itself with the North Wing and South Wing equipment configured.
+
+![{8B3A3022-1301-430C-85D0-E42A1E6B9894}](https://github.com/user-attachments/assets/9a6b0386-abf7-467c-8c37-c2912734a753)
+
+## DNS Server
 
 
 
