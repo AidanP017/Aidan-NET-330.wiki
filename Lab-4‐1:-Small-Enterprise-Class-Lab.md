@@ -1,7 +1,7 @@
-## Purpose
+# Purpose
 For this lab, we grouped up and configured a small enterprise using our workstations and physical equipment. Our group configured Clinic and Admin users in the Yonder group in order to ping the two for establishing connections.
 ***
-## Consoling Into Switch
+# Consoling Into Switch
 Using PuTTY, we could console into the Catalyst switch by performing a series of steps.
 
 1. Plug the serial console cable (light blue) into the USB port on the workstation.
@@ -28,7 +28,7 @@ Using PuTTY, we could console into the Catalyst switch by performing a series of
 
 8. Click **Open** and you should now have access to the switch configuration.
 ***
-## Multi-Layer Switch Configuration
+# Multi-Layer Switch Configuration
 First, we configured the multi-layer switch after connecting it physically. We started by setting the hostname by typing ```hostname Yonder-MLS```.
 
 Then we enabled routing to be configured on the switch: ```ip routing```
