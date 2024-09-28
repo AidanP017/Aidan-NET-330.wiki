@@ -101,3 +101,15 @@ Clinic to Admin Ping:
 Admin to Clinic Ping:
 
 ![{70EA1A46-D1D8-44E5-A76E-FA77809D2892}](https://github.com/user-attachments/assets/cfd22913-188c-44a8-9340-830dbccf901c)
+***
+# Cisco Configuration Tips
+We also learned some useful commands for performing Cisco configurations.
+
+* By default, Cisco does not save configuration changes which means they will be lost during a reboot if not saved properly. But current configurations can be saved by using one of two commands:
+* * ```copy running-configuration startup-configuration```
+* * ```copy run start```
+* Using the commands ```show run``` or ```do show run``` in configuration mode will show the entire Cisco configuration.
+* Configuration settings and lines can be deleted by adding a ```no``` in front of the line and retyping it.
+***
+# Troubleshooting
+One issue that we encountered was that the Clinic and Admin PCs were connecting to the router as opposed to the switches due to the trunk ports not being configured as such ports. After running the command ```switchport mode trunk```, the setup worked correctly.
