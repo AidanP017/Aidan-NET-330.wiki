@@ -123,6 +123,20 @@ To verify that clients can resolve the DNS server when configured via DHCP, the 
 
 ![{44EF93B6-F67F-4798-A7B1-586F0FC6FCCA}](https://github.com/user-attachments/assets/a11faff1-f437-4f65-8bd2-98f61bdbbe8a)
 
+## Counseling Center
+After configuring the above equipment, we configured the interfaces for the Counseling Center. First, we connected the Counseling Center Edge switch to the Counseling-01 and Counseling-02 workstations on the ports FastEthernet0/2 and FastEthernet0/3, respectively.
+
+![{863E0EDA-4C93-4E9A-AAF7-1973BEE2BB7E}](https://github.com/user-attachments/assets/94f4251b-dfef-42f5-91c8-acab52f4b541)
+
+Then we added vlan 40 (Counseling) to the switch and assigned it to the two workstations.
+
+![{5ECB4351-ED1A-4645-B8B3-79EC72C0CC94}](https://github.com/user-attachments/assets/eb184a14-bbc7-462c-8e33-798fcbe099fd)
+![{7F7593C8-DF9F-489B-ABC7-A03D4881A8DE}](https://github.com/user-attachments/assets/eb7ce9c9-caac-4188-9c40-af6e9d5484ee)
+
+If configured correctly, both workstations should be able to request DHCP addresses that include the DNS server.
+
+![{DCF4A6CC-7E4E-40D2-BE4F-410B2CE16101}](https://github.com/user-attachments/assets/794c0fad-2867-4a6f-85b0-a93388863be7)
+![{BB2E5874-6B72-42E6-99C4-AB621B0B79B7}](https://github.com/user-attachments/assets/679fc9c3-ed4a-4a21-bd52-c6d2f6d4339f)
 
 
 ## Troubleshooting
