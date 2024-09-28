@@ -101,6 +101,20 @@ Here is a glimpse of the appearance of the network itself with the North Wing an
 ![{8B3A3022-1301-430C-85D0-E42A1E6B9894}](https://github.com/user-attachments/assets/9a6b0386-abf7-467c-8c37-c2912734a753)
 
 ## DNS Server
+Next, we configured the DNS server in the network to assign to clients and enable DNS recursion.
+
+First we enabled DNS services on the DNS server and created type A Records for the two servers (DHCP and DNS). An IP address of 10.21.7.3 was used for the DNS server and record while the DHCP IP address was copied over (10.21.7.2).
+
+![{D81D3E6E-682F-49E0-99BC-4CB761C41925}](https://github.com/user-attachments/assets/c428af9a-9185-47a3-9aa0-080a1a1e69cd)
+
+The DNS server was then connected to the Data Center Core switch like the DHCP server.
+
+![{1FCEE0CE-C66C-4E22-9902-BFD150C7E86B}](https://github.com/user-attachments/assets/38ae674b-e81f-4e7e-b751-5888b75eb6fe)
+
+Then we added the DNS server to the DHCP server so the former can be assigned to clients.
+
+![{CD8A11C5-20AE-4E23-83D6-C5D9A6F2A45B}](https://github.com/user-attachments/assets/7c735910-2e66-4f32-8213-c3a08e7ae992)
+
 
 
 
