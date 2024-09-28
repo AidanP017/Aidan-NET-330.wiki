@@ -1,6 +1,29 @@
 ## Purpose
 For this lab, we grouped up and configured a small enterprise using our workstations and physical equipment. Our group configured Clinic and Admin users in the Yonder group in order to ping the two for establishing connections.
 ***
+## Consoling Into Switch
+Using PuTTY, we could console into the Catalyst switch by performing a series of steps.
+
+1. Plug the serial console cable (light blue) into the USB port on the workstation.
+2. Open the Device Manager on the workstation to see what COM port is being used.
+![{BB98E756-A235-400C-9FA8-628F481940F0}](https://github.com/user-attachments/assets/eff6666f-60b3-46fd-8927-0b262b457918)
+3. Connect the cable to the console port on the switch.
+4. Power on the switch.
+5. Open PuTTY on the workstation.
+6. In the Configuration tab, navigate to **Connection > Serial** and enter the following information:
+* Serial line to connect to is the COM port that was found in step 2.
+* Bits per sec (Speed) should be set to 9600.
+* Data bits should be set to 8.
+* Parity should be set to None.
+* Stop bits should be set to 1.
+* Flow control should be set to None (XON/XOFF).
+* Example Display:
+![{31FC813C-7FA5-4C3C-A926-D18DFC7AC51E}](https://github.com/user-attachments/assets/cf7f2492-5e40-4094-9b2e-bfd1927b7aa7)
+7. Navigate to **Session > Serial** and change the COM port to the one found in step 2.
+* Example Display:
+![{98F511FD-3527-4E7E-93E7-1AE74BB98FDD}](https://github.com/user-attachments/assets/ddac7719-82b5-4f20-9904-22acaedaeb99)
+8. Click **Open** and you should now have access to the switch configuration.
+***
 ## Multi-Layer Switch Configuration
 First, we configured the multi-layer switch after connecting it physically. We started by setting the hostname by typing ```hostname Yonder-MLS```.
 
@@ -65,5 +88,16 @@ The same port was defined for the trunk port, but the access port was configured
 ```int gi2/0/2``` --> ```switchport access vlan 410```
 
 With these configurations established and saved, we used our Foster workstations booted to Kali as PCs and connected them to the appropriate switches, setting the proper IP and subnet mask information.
+
+In our case, we used an IP address of 192.168.40.1/24 for the Clinic PC and an IP address of 192.168.41.1/24 for the Admin PC.
 ***
 # Connection Testing
+To test connectivity, we pinged between the Clinic and Admin PCs on the North and South switches, respectively.
+
+Clinic to Admin Ping:
+
+![{F1670CBF-01EE-46D3-A85C-AF026D7F1C49}](https://github.com/user-attachments/assets/1b2ed0b0-c339-4bbe-943e-dc5bd3608de4)
+
+Admin to Clinic Ping:
+
+![{70EA1A46-D1D8-44E5-A76E-FA77809D2892}](https://github.com/user-attachments/assets/cfd22913-188c-44a8-9340-830dbccf901c)
