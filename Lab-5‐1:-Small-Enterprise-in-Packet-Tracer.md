@@ -84,7 +84,15 @@ To further test connectivity, another client was added to the North Wing Edge sw
 ![{AAEBAAA5-3AA7-4910-80F5-96DA3D2E8706}](https://github.com/user-attachments/assets/616418fe-0c9a-4007-b84b-8e7c61cecde5)
 
 ## South Wing
-South Wing
+For the South Wing equipment, the same processes for all of the North Wing equipment were repeated.
+* Adding the VLANs.
+* Configuring the trunk ports to connect to the router and Edge switch.
+
+To test connectivity, the Clinic-01 workstation from the North Wing pinged the Clinic-07 workstation from the South Wing and vise versa, both of which were assigned to vlan 10.
+
+![{B5EE8F56-BAD7-484F-9321-343FC8AD174C}](https://github.com/user-attachments/assets/29e10903-d0e9-4240-86df-76e91d185e43)
+
+
 
 
 
