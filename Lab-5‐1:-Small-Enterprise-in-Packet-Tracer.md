@@ -109,7 +109,7 @@ First, we set up the IP information for the DNS server itself.
 
 Next, we enabled DNS services on the server and created type A Records for the two servers (DHCP and DNS). An IP address of 10.21.7.3 was used for the DNS server and record while the DHCP IP address was copied over (10.21.7.2).
 
-![{9DFF2846-45F9-47FD-B9E9-9992ACCBB8C5}](https://github.com/user-attachments/assets/053ceece-d3d7-4195-b109-98e0a84ffe48)
+![{4A067368-C0B3-4AC8-9072-7F4CB6F0B992}](https://github.com/user-attachments/assets/a58ae9d3-8124-43ae-93f8-3b16333a4c65)
 
 The DNS server was then connected to the Data Center Core switch like the DHCP server.
 
@@ -119,8 +119,9 @@ Then we added the DNS server to the DHCP server so the former can be assigned to
 
 ![{CD8A11C5-20AE-4E23-83D6-C5D9A6F2A45B}](https://github.com/user-attachments/assets/7c735910-2e66-4f32-8213-c3a08e7ae992)
 
+To verify that clients can resolve the DNS server when configured via DHCP, the Clinic-06 workstation was re-assigned. The DNS server should now be there if configured correctly.
 
-
+![{44EF93B6-F67F-4798-A7B1-586F0FC6FCCA}](https://github.com/user-attachments/assets/a11faff1-f437-4f65-8bd2-98f61bdbbe8a)
 
 
 
