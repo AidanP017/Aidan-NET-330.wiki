@@ -18,9 +18,11 @@ Using PuTTY, we could console into the Catalyst switch by performing a series of
 * Stop bits should be set to 1.
 * Flow control should be set to None (XON/XOFF).
 * Example Display:
+
 ![{31FC813C-7FA5-4C3C-A926-D18DFC7AC51E}](https://github.com/user-attachments/assets/cf7f2492-5e40-4094-9b2e-bfd1927b7aa7)
 7. Navigate to **Session > Serial** and change the COM port to the one found in step 2.
 * Example Display:
+
 ![{98F511FD-3527-4E7E-93E7-1AE74BB98FDD}](https://github.com/user-attachments/assets/ddac7719-82b5-4f20-9904-22acaedaeb99)
 8. Click **Open** and you should now have access to the switch configuration.
 ***
