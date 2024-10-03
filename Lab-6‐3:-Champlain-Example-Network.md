@@ -29,3 +29,11 @@ Lastly, we assigned the address pool and the access rule to the interfaces with 
 
 ![{9AED6CCE-46E0-40AF-8407-A17E2B4E0280}](https://github.com/user-attachments/assets/426e09c9-7ebc-4911-a645-efa8c971e17f)
 
+If configured correctly, the Foster and Skiff PCs should be able to ping the BT server.
+
+![{F0B79E92-C1EA-4F00-A241-BF081F1D3051}](https://github.com/user-attachments/assets/5b87cc40-384d-4b00-a484-eac8e02daa3b)
+
+At the same time, running the command ```show ip nat translations``` on the CC Border Router should display the working NAT in a table format.
+
+![{E096D49C-B350-4BD9-A1DC-F048643E0C7A}](https://github.com/user-attachments/assets/1485f7a8-1368-4de2-b327-3c733e6afcda)
+***
