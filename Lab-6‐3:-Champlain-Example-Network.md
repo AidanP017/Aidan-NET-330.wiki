@@ -36,4 +36,20 @@ If configured correctly, the Foster and Skiff PCs should be able to ping the BT 
 At the same time, running the command ```show ip nat translations``` on the CC Border Router should display the working NAT in a table format.
 
 ![{E096D49C-B350-4BD9-A1DC-F048643E0C7A}](https://github.com/user-attachments/assets/1485f7a8-1368-4de2-b327-3c733e6afcda)
+
+In addition, we used the command ```copy run start``` to save these configuration changes so they would not be lost when closing the file.
+
+![{0323CF1C-DA92-40D0-8255-4539EDC2B8DE}](https://github.com/user-attachments/assets/57bd963f-7639-49de-8192-d41633b3e7cb)
 ***
+# Static NAT Configuration
+After this, we configured static NAT on the CC Border Router to allow the BT server to access the Ireland public web server. [Lab 6-1](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-6%E2%80%901:-Static-NAT-Configuration) on static NAT configuration will be a helpful reference here.
+
+First, we defined the FastEthernet0/1 (219.93.144.1) and FastEthernet0/0 (192.168.100.1) ports as the inside and outside of the NAT network, respectively.
+
+![{F85CD17C-5BC8-4C54-9813-5B69E4713696}](https://github.com/user-attachments/assets/b05747b3-ac20-4c19-ad60-b0d6f2c67666)
+
+Then we created a static rule associated with the web server's private IP address and public IP address, respectively.
+
+![{5849505C-F207-4DF7-96E4-CB5561EBCB06}](https://github.com/user-attachments/assets/1bf08d83-e7d5-4758-9afe-8dbf4f32496a)
+
+If configured correctly, it should now be possible to ping the web server's private IP address of
