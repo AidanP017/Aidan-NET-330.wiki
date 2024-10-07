@@ -52,4 +52,11 @@ Then we created a static rule associated with the web server's private IP addres
 
 ![{5849505C-F207-4DF7-96E4-CB5561EBCB06}](https://github.com/user-attachments/assets/1bf08d83-e7d5-4758-9afe-8dbf4f32496a)
 
-If configured correctly, it should now be possible to ping the web server's private IP address of
+If configured correctly, it should now be possible to ping the web server's private IP address of 219.93.144.121.
+
+![{9B20E434-A9EA-43A7-ADC9-F947C600AD44}](https://github.com/user-attachments/assets/1ded637a-e7cd-4587-9b10-4504f5b8d164)
+***
+# Troubleshooting
+One specific issue occurred with the static NAT configuration that prevented me from pinging the Ireland public web server from the BT server. For all of my pings, I attempted PDUs between the two servers and received **Failed** statuses. However, by repeating the pings in the command prompt of the BT server, I was eventually able to get successful results. This might have been a networking issue that did not allow me to send PDUs between the two servers when performing pings, however this workaround allowed me to get the results I was looking for.
+
+On a different note, I also had a number of extra access rules in my ```show ip nat translations``` table due to attempting to configure multiple access rules in response to my situation with the first issue. Although these additional access rules did not prevent me from pinging the two servers or interfere with my static NAT configuration, I removed each of them with the ```no <IP_NAT_Rule_Goes_Here>``` command in the config terminal of the CC Border Router to clean things up.
