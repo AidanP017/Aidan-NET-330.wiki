@@ -44,3 +44,16 @@ If configured correctly, the PCs in the network should be able to ping the exter
 Further, we can also verify that PAT is working by going to Router 1 and using the command ```show ip nat translations``` which will display how TCP ports are being used to track connections in the NAT table.
 
 ![{89034F4D-C6F1-410D-8B2B-27E15BFEF843}](https://github.com/user-attachments/assets/7440c677-cc7c-422e-9c9f-2f1399237742)
+***
+# Using Simulation Mode
+Although Packet Tracer uses Realtime mode to show the success or failure of pings between devices, using Simulation Mode will provide a more detailed illustration of these pings as traffic packets travel from device to device.
+
+<Image of Simulation mode here with some packets>
+
+Looking at one of these packets, users can see important information about the whereabouts of packets, network details, and associated protocols.
+
+<Image of a packet in Simulation mode and its contents>
+
+Further, users can filter the protocols to only show packets associated with these protocols specifically. This can be useful for understanding what protocols are relevant for certain functions in the network such as sending pings.
+
+<Image of different protocol filters list>
