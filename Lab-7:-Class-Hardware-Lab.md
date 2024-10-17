@@ -124,6 +124,8 @@ Admin PC:
 
 ![image](https://github.com/user-attachments/assets/b2966eab-24b5-4a79-910c-f225f5d95400)
 
+![image](https://github.com/user-attachments/assets/ce20eb49-9625-4aa7-807d-da0842feefff)
+
 Staff PC:
 
-![image](https://github.com/user-attachments/assets/39dc394d-9b0e-48ad-bfc3-6a17dfd7a41f)
+![image](https://github.com/user-attachments/assets/2d8c544a-1af2-434f-9437-037373087041)
