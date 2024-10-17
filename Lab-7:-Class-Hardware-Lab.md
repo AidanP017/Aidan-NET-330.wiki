@@ -119,3 +119,11 @@ The port for routing was also configured and assigned to the default VLAN.
 ```
 
 If everything was established appropriately, it should have been possible to access the public web server using internal PCs.
+
+Admin PC:
+
+![image](https://github.com/user-attachments/assets/b2966eab-24b5-4a79-910c-f225f5d95400)
+
+Staff PC:
+
+![image](https://github.com/user-attachments/assets/39dc394d-9b0e-48ad-bfc3-6a17dfd7a41f)
