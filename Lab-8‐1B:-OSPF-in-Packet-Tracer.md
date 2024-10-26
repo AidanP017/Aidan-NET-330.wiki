@@ -30,4 +30,7 @@ Next, we configured the Data Center Router by following largely the same steps.
 
 ![{8EC9B34F-D482-4F59-9230-971CBA688543}](https://github.com/user-attachments/assets/652bbce7-3c0d-43bf-a3f5-b77d6553a3f6)
 
-The ports of GigabitEthernet0/0, 0/1, and 0/2 were also configured in relation to the table in 
+The ports of GigabitEthernet0/0, 0/1, and 0/2 were also configured in relation to the table in the [Assignments table](
+
+![{EEF69AEE-B88E-47F6-896A-8712780E0200}](https://github.com/user-attachments/assets/8f8c011c-d34d-4067-9acd-4203a50a18a6)
+
