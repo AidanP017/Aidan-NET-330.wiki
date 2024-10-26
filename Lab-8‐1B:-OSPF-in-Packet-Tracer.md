@@ -38,3 +38,16 @@ OSPF was lastly configured on the router for the three networks.
 
 ![{90F21E17-958A-4542-A540-4714CBB6D9CE}](https://github.com/user-attachments/assets/d7ea904d-1a12-4948-8e24-60e7dd8bcf35)
 ***
+# East Router Configuration
+After this, we configured the East router.
+
+![{B0EECFED-A8AB-4992-834B-9C3888CAE7F4}](https://github.com/user-attachments/assets/772e2d01-a55c-4e8c-9340-4106fef971ed)
+
+The ports of GigabitEthernet0/0 and 0/1 were configured referencing the table.
+
+![{AF32FE03-FEB0-4456-9FF3-174FFC64508F}](https://github.com/user-attachments/assets/23557a5a-b9be-46dc-bbff-db81e65af509)
+
+And OSPF was configured for the two networks.
+
+![{B5107943-0AD7-44BE-8D02-BB8D1AF1A174}](https://github.com/user-attachments/assets/f7ee8efc-6cb6-455c-a69c-f213aee28ea7)
+***
