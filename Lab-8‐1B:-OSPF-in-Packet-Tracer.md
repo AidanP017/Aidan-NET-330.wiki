@@ -21,3 +21,8 @@ Then we configured the port GigabitEthernet0/0 which connected to the Data Cente
 
 ![{0E69D2E1-744E-4BE7-A171-5357CB45FE1D}](https://github.com/user-attachments/assets/23efc72c-f471-457a-ada9-776bf76278c1)
 
+Lastly, we configured OSPF on the router.
+
+![{872CB582-3BF6-4E6F-8ED3-FE084FA44A7C}](https://github.com/user-attachments/assets/cadc0614-34eb-4668-92e9-3f22b542513e)
+***
+# Data Center Router Configuration
