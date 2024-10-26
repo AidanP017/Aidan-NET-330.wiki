@@ -65,3 +65,15 @@ OSPF was configured for the two networks.
 
 ![{49CC0075-1A3C-426D-8101-420B2815E84C}](https://github.com/user-attachments/assets/923ff829-ef40-4af8-95a5-1dfb5f6c0f6d)
 ***
+# Connection Testing
+If everything was configured successfully, it should be possible to ping between the West and East PCs.
+
+![{8EB38420-1EDB-480B-A0EF-10DB78C7BEE5}](https://github.com/user-attachments/assets/fd39c65f-d85b-43b3-b212-faf6c8522720)
+
+Running the command ```sh ip route``` on the Data Center, East, and West routers should also output appropriate results.
+
+![{0DF93B96-D768-4C7B-87E9-E5CE5F5B8B11}](https://github.com/user-attachments/assets/5a154851-c22e-45b6-a47c-e1a5cfae74ad)
+
+![{C6ED4FDE-AD87-4E88-8DAA-F3448048FB9E}](https://github.com/user-attachments/assets/23b73ae5-d54d-43eb-aa8e-2cbe71274eeb)
+
+![{5383EFEF-2B31-4EE3-A5E7-F3DB95F41F3A}](https://github.com/user-attachments/assets/0b1d00ee-8138-4a9f-aac8-b31b57eb134a)
