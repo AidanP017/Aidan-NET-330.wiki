@@ -32,7 +32,7 @@ Next, we configured the Data Center Router by following largely the same steps.
 
 The ports of GigabitEthernet0/0, 0/1, and 0/2 were also configured in relation to the [Assignments table.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-8%E2%80%901B:-OSPF-in-Packet-Tracer#assignments)
 
-![{EEF69AEE-B88E-47F6-896A-8712780E0200}](https://github.com/user-attachments/assets/8f8c011c-d34d-4067-9acd-4203a50a18a6)
+![{B167AEE7-1568-4D06-ACC3-05202A654E44}](https://github.com/user-attachments/assets/b31a88f1-4fa2-4228-8dea-19102ceac7c1)
 
 OSPF was lastly configured on the router for the three networks.
 
@@ -50,4 +50,18 @@ The ports of GigabitEthernet0/0 and 0/1 were configured referencing the table.
 And OSPF was configured for the two networks.
 
 ![{B5107943-0AD7-44BE-8D02-BB8D1AF1A174}](https://github.com/user-attachments/assets/f7ee8efc-6cb6-455c-a69c-f213aee28ea7)
+***
+# West Router Configuration
+
+Finally, we configured the West Router similar to that of the East Router.
+
+![{D06F78ED-3275-4CC4-9A8D-FE895B1361A6}](https://github.com/user-attachments/assets/badb43d5-e88f-4dc5-b880-628bea52189f)
+
+The ports of GigabitEthernet0/0 and 0/1 were configured referencing the table.
+
+![{52360B27-2B7A-4D9C-B704-AEAD4938C677}](https://github.com/user-attachments/assets/f34b2c8f-0509-49d3-a2fb-5502f5a6458e)
+
+OSPF was configured for the two networks.
+
+![{49CC0075-1A3C-426D-8101-420B2815E84C}](https://github.com/user-attachments/assets/923ff829-ef40-4af8-95a5-1dfb5f6c0f6d)
 ***
