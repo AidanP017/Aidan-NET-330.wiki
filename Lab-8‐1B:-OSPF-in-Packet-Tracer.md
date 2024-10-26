@@ -26,3 +26,8 @@ Lastly, we configured OSPF on the router.
 ![{872CB582-3BF6-4E6F-8ED3-FE084FA44A7C}](https://github.com/user-attachments/assets/cadc0614-34eb-4668-92e9-3f22b542513e)
 ***
 # Data Center Router Configuration
+Next, we configured the Data Center Router by following largely the same steps.
+
+![{8EC9B34F-D482-4F59-9230-971CBA688543}](https://github.com/user-attachments/assets/652bbce7-3c0d-43bf-a3f5-b77d6553a3f6)
+
+The ports of GigabitEthernet0/0, 0/1, and 0/2 were also configured in relation to the table in 
