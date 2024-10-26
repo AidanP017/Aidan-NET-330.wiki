@@ -43,7 +43,7 @@ After this, we configured the East router.
 
 ![{B0EECFED-A8AB-4992-834B-9C3888CAE7F4}](https://github.com/user-attachments/assets/772e2d01-a55c-4e8c-9340-4106fef971ed)
 
-The ports of GigabitEthernet0/0 and 0/1 were configured referencing the table.
+The ports of GigabitEthernet0/0 and 0/1 were configured referencing the [table.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-8%E2%80%901B:-OSPF-in-Packet-Tracer#assignments)
 
 ![{AF32FE03-FEB0-4456-9FF3-174FFC64508F}](https://github.com/user-attachments/assets/23557a5a-b9be-46dc-bbff-db81e65af509)
 
@@ -57,7 +57,7 @@ Finally, we configured the West Router similar to that of the East Router.
 
 ![{D06F78ED-3275-4CC4-9A8D-FE895B1361A6}](https://github.com/user-attachments/assets/badb43d5-e88f-4dc5-b880-628bea52189f)
 
-The ports of GigabitEthernet0/0 and 0/1 were configured referencing the table.
+The ports of GigabitEthernet0/0 and 0/1 were configured referencing the [table.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-8%E2%80%901B:-OSPF-in-Packet-Tracer#assignments)
 
 ![{52360B27-2B7A-4D9C-B704-AEAD4938C677}](https://github.com/user-attachments/assets/f34b2c8f-0509-49d3-a2fb-5502f5a6458e)
 
