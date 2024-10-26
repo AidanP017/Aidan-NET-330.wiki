@@ -30,7 +30,11 @@ Next, we configured the Data Center Router by following largely the same steps.
 
 ![{8EC9B34F-D482-4F59-9230-971CBA688543}](https://github.com/user-attachments/assets/652bbce7-3c0d-43bf-a3f5-b77d6553a3f6)
 
-The ports of GigabitEthernet0/0, 0/1, and 0/2 were also configured in relation to the table in the [Assignments table](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-8%E2%80%901B:-OSPF-in-Packet-Tracer#assignments)
+The ports of GigabitEthernet0/0, 0/1, and 0/2 were also configured in relation to the [Assignments table.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-8%E2%80%901B:-OSPF-in-Packet-Tracer#assignments)
 
 ![{EEF69AEE-B88E-47F6-896A-8712780E0200}](https://github.com/user-attachments/assets/8f8c011c-d34d-4067-9acd-4203a50a18a6)
 
+OSPF was lastly configured on the router for the three networks.
+
+![{90F21E17-958A-4542-A540-4714CBB6D9CE}](https://github.com/user-attachments/assets/d7ea904d-1a12-4948-8e24-60e7dd8bcf35)
+***
