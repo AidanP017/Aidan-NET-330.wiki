@@ -70,4 +70,4 @@ copy run start
 
 Running the command ```show run``` or ```do show run``` if in (config) should verify that the FastEthernet ports were properly configured.
 
-![{A8B69B71-FBDC-4650-874C-436BD9DDE8F7}](https://github.com/user-attachments/assets/e04379fb-3fa5-4ba0-816b-d8f8d44a7364)
+![{9382AB03-36BE-4887-9DB8-E3E7A27AA7EA}](https://github.com/user-attachments/assets/83132dd5-351b-44f9-9fac-2878f42a17e9)
