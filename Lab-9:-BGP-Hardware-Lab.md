@@ -41,3 +41,23 @@ ip address 192.168.1.1 255.255.255.252
 no shut
 exit
 ```
+***
+# Configuring Routing and BGP
+After configuring the interfaces, we configured routing and BGP by first defining the autonomous system (AS) for the router.
+
+```router bgp 1010```
+
+Then, we configured the BGP peers which corresponded to the neighboring IPs of Pacific-ISP (192.168.1.2/30) and Burlington-BTV (192.168.2.2/30).
+
+```
+neighbor 192.168.1.2 remote-as 2054
+neighbor 192.168.2.2 remote-as 3033
+```
+
+Lastly, we configured the BGP advertise networks.
+
+```
+network 192.168.1.0 255.255.255.252 (to Pacific-ISP)
+network 192.168.2.0 255.255.255.252 (to Burlington-BTV)
+```
+***
