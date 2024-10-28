@@ -71,3 +71,7 @@ copy run start
 Running the command ```show run``` or ```do show run``` if in (config) should verify that the FastEthernet ports were properly configured.
 
 ![{9382AB03-36BE-4887-9DB8-E3E7A27AA7EA}](https://github.com/user-attachments/assets/83132dd5-351b-44f9-9fac-2878f42a17e9)
+
+After connecting to the other routers, it should be possible to view the routing tables with the BGP routes successfully configured by running the command ```show ip route``` or ```do show ip route``` if in (config).
+
+![{60EE511A-A7B5-4AC3-AC4B-A94CE0B92621}](https://github.com/user-attachments/assets/b4a58fdb-4e6d-48f6-9c55-9eaccc5efa36)
