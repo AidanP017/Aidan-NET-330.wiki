@@ -60,4 +60,14 @@ Lastly, we configured the BGP advertise networks.
 network 192.168.1.0 255.255.255.252 (to Pacific-ISP)
 network 192.168.2.0 255.255.255.252 (to Burlington-BTV)
 ```
-***
+
+The configurations were saved after establishing them.
+
+```
+end
+copy run start
+```
+
+Running the command ```show run``` or ```do show run``` if in (config) should verify that the FastEthernet ports were properly configured.
+
+![{A8B69B71-FBDC-4650-874C-436BD9DDE8F7}](https://github.com/user-attachments/assets/e04379fb-3fa5-4ba0-816b-d8f8d44a7364)
