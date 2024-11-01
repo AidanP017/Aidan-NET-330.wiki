@@ -37,8 +37,15 @@ This time, OSPF routing was set up for the MTL network as well as the BTV-MTL Li
 # BTV-Dist-Multi-Layer Switch Configuration
 The last network device configured was the BTV-Dist-Multi-Layer Switch, which would also be used to host VLANs.
 
-VLANs 5, 6, and 10 were created in relation to the networks in the [table.](
+VLANs 5, 6, and 10 were created in relation to the networks in the [table.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-9%E2%80%901:-Build-a-Network-Challenge#assignments)
 
 ![{6E20EC23-D702-4A2A-A2C0-1BAFD2F57624}](https://github.com/user-attachments/assets/4f41ae8f-1394-4771-8374-81bd72890380)
 
+FastEthernet0/2 and 0/6 were assigned as access ports for VLANs 5 and 6, respectively.
 
+![{680D7298-4881-4355-827A-B3E20D2D6F75}](https://github.com/user-attachments/assets/cd813221-9aef-4145-a348-b60c17f1b31e)
+
+FastEthernet0/1 was assigned as an access port for VLAN 10 to connect to the BTV-Router.
+
+![{62297673-4951-44F0-B715-9F465E5D567D}](https://github.com/user-attachments/assets/743b63b7-fc5a-416c-8396-7fa96347f4a3)
+***
