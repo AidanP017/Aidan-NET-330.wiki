@@ -34,4 +34,11 @@ This time, OSPF routing was set up for the MTL network as well as the BTV-MTL Li
 
 ![{2B4864A6-A953-4DB4-B784-68D97B8A20B8}](https://github.com/user-attachments/assets/9f4c4cad-2853-4035-854a-f8f19de4c34a)
 ***
-# 
+# BTV-Dist-Multi-Layer Switch Configuration
+The last network device configured was the BTV-Dist-Multi-Layer Switch, which would also be used to host VLANs.
+
+VLANs 5, 6, and 10 were created in relation to the networks in the [table.](
+
+![{6E20EC23-D702-4A2A-A2C0-1BAFD2F57624}](https://github.com/user-attachments/assets/4f41ae8f-1394-4771-8374-81bd72890380)
+
+
