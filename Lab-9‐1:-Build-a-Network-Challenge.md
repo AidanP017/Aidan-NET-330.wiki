@@ -28,3 +28,10 @@ Lastly, we configured OSPF routing for the two configured networks.
 ![{A5678C2F-10FD-4BC3-860B-1027666648AB}](https://github.com/user-attachments/assets/0348b6ce-20ae-4e9d-a8f1-fca1834b451e)
 ***
 # MTL Router Configuration
+Next, we configured the MTL Router in a similar manner.
+
+This time, OSPF routing was set up for the MTL network as well as the BTV-MTL Link network.
+
+![{2B4864A6-A953-4DB4-B784-68D97B8A20B8}](https://github.com/user-attachments/assets/9f4c4cad-2853-4035-854a-f8f19de4c34a)
+***
+# 
