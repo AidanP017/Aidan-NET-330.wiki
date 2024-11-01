@@ -23,3 +23,8 @@ Then with the configuration of Serial0/1/0, which was configured for the BTV-MTL
 
 ![{1AE66461-B39D-4BB8-B511-B19A428233D7}](https://github.com/user-attachments/assets/fb2f714a-dcc3-4927-b8f7-775fe08fcd38)
 
+Lastly, we configured OSPF routing for the two configured networks.
+
+![{A5678C2F-10FD-4BC3-860B-1027666648AB}](https://github.com/user-attachments/assets/0348b6ce-20ae-4e9d-a8f1-fca1834b451e)
+***
+# MTL Router Configuration
