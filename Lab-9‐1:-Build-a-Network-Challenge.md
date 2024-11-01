@@ -12,3 +12,14 @@ The following table was used for assigning IPs in the Foster network.
 | BTV Core        | 172.16.10.0/24  | 172.16.10.1     |
 | MTL Network     | 172.16.20.0/24  | 172.16.20.1     |
 ***
+# BTV Router Configuration
+First, we configured the routers in the network starting with the BTV Router.
+
+Starting with the configuration of FastEthernet0/1, which was configured for the BTV Core network.
+
+![{75A1AB39-9645-40E3-8A23-811DF09E9C05}](https://github.com/user-attachments/assets/98c04bc1-b406-4ce9-a9c0-a38c5a2328b5)
+
+Then with the configuration of Serial0/1/0, which was configured for the BTV-MTL Link network.
+
+![{1AE66461-B39D-4BB8-B511-B19A428233D7}](https://github.com/user-attachments/assets/fb2f714a-dcc3-4927-b8f7-775fe08fcd38)
+
