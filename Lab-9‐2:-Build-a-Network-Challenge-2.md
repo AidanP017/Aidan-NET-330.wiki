@@ -54,7 +54,7 @@ We also advertised networks within the router's AS.
 ![{1F751012-EC5D-4DBE-AE03-9D6AEDDDD91D}](https://github.com/user-attachments/assets/044e0db9-d8bc-49f4-8a12-428eb6674565)
 ***
 # Pacific-ISP Configuration
-Then we configured the Pacific-ISP router in a similar manner to that of the [Vermont-ISP router.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-9%E2%80%902%3A-Build-a-Network-Challenge-2/_edit#vermont-isp-configuration)
+Then we configured the Pacific-ISP router in a similar manner to that of the [Vermont-ISP router.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-9%E2%80%902:-Build-a-Network-Challenge-2#vermont-isp-configuration)
 
 Here, the hostname was configured as well as the interfaces for FastEthernet0/0, 0/1, and Serial0/1/0 which correspond to the VermontISP-PacificISP, PacificISP-Partner Co., and PacificISP-Customer Co. networks, respectively.
 
