@@ -80,7 +80,7 @@ Then we configured BGP for the router and established its peer---that being the 
 ![{AC06F0C8-671C-4E6C-BBC9-8775EE196B05}](https://github.com/user-attachments/assets/120d5b61-955f-467e-a381-dc032ee0fdc2)
 ***
 # Customer Co. Configuration
-Finally, we configured the Customer Co. router in a similar manner to that of the [Partner Co. router.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-9%E2%80%902%3A-Build-a-Network-Challenge-2/_edit#partner-co-configuration)
+Finally, we configured the Customer Co. router in a similar manner to that of the [Partner Co. router.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-9%E2%80%902:-Build-a-Network-Challenge-2#partner-co-configuration)
 
 Serial0/1/0 corresponds to the PacificISP-Customer Co. network, while FastEthernet0/0 corresponds to the Customer Co. network.
 
