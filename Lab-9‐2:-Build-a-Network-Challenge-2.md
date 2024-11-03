@@ -91,18 +91,28 @@ Then we configured BGP for the router and established its peer---that also being
 ![{AFC0F6F9-78B9-4A16-B0FF-60125AE157F8}](https://github.com/user-attachments/assets/bc6f8c4f-0f8f-4d8c-a931-a3c23ae8a747)
 ***
 # Troubleshooting
+When attempting to establish connectivity, I was not able to get successful pings between the Customer PC and Data Center Station.
+
+The first thing I troubleshooted was the BTV router's BGP to establish its peer---that being the 192.168.2.1 address from the Vermont-ISP router.
+
 ![{2294190F-5EE2-4FAA-86D4-7095A1BCDB35}](https://github.com/user-attachments/assets/18b42fbe-8107-46e0-aef0-33fa869983ef)
 
-Had to manually configure the gateway here cause it was not present.
+The next thing I noticed was that the default gateway for the Partner Co. laptop was not configured. I manually configured and verified it.
 
 ![{492D96D2-4709-48B8-A131-64F34F40989A}](https://github.com/user-attachments/assets/a181d5a9-c3d9-46ed-9b04-30c2de7b9d1a)
 
+I also noticed one last issue with the Partner Co. router where I misconfigured the BGP peer. Instead of 192.168.4.1 which corresponds to the PacificISP-Customer Co. network, it should have been configured for 192.168.3.1 which corresponds to the PacificISP-Partner Co. network as it should.
+
 ![{D52529E9-638A-4B28-A6EE-0326060F516A}](https://github.com/user-attachments/assets/cca803a9-206b-445a-929d-b1ad02db921c)
 
-Remember to enter the command ```copy run start``` on each of the routers to save their configurations when closing the file.
+**Note:** Remember to enter the command ```copy run start``` on each of the routers to save their configurations when closing the file or resetting the environment.
 ***
 # Connectivity Testing
+After performing these troubleshooting tasks, I was able to get successful pings between the Customer PC and Data Center Station.
+
 ![{342A1257-B1F1-435A-B1A5-6A31AE61E67D}](https://github.com/user-attachments/assets/66a98055-2ad1-4528-ba30-ec063319abe2)
+
+Running the command ```sh ip route``` also allowed me to verify that the BGP configurations were properly established and added to the routing tables in the routers below.
 
 ![{34450F1D-B3FD-4135-B074-2744C9404B9A}](https://github.com/user-attachments/assets/e36f4e00-9817-4a9a-9389-a0154ddea457)
 
