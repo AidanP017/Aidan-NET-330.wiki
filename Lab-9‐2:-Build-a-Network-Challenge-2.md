@@ -90,3 +90,22 @@ Then we configured BGP for the router and established its peer---that also being
 
 ![{AFC0F6F9-78B9-4A16-B0FF-60125AE157F8}](https://github.com/user-attachments/assets/bc6f8c4f-0f8f-4d8c-a931-a3c23ae8a747)
 ***
+# Troubleshooting
+![{2294190F-5EE2-4FAA-86D4-7095A1BCDB35}](https://github.com/user-attachments/assets/18b42fbe-8107-46e0-aef0-33fa869983ef)
+
+Had to manually configure the gateway here cause it was not present.
+
+![{492D96D2-4709-48B8-A131-64F34F40989A}](https://github.com/user-attachments/assets/a181d5a9-c3d9-46ed-9b04-30c2de7b9d1a)
+
+![{D52529E9-638A-4B28-A6EE-0326060F516A}](https://github.com/user-attachments/assets/cca803a9-206b-445a-929d-b1ad02db921c)
+
+Remember to enter the command ```copy run start``` on each of the routers to save their configurations when closing the file.
+***
+# Connectivity Testing
+![{342A1257-B1F1-435A-B1A5-6A31AE61E67D}](https://github.com/user-attachments/assets/66a98055-2ad1-4528-ba30-ec063319abe2)
+
+![{34450F1D-B3FD-4135-B074-2744C9404B9A}](https://github.com/user-attachments/assets/e36f4e00-9817-4a9a-9389-a0154ddea457)
+
+![{8B24D3BF-B9A0-4BF2-98ED-54C365A12382}](https://github.com/user-attachments/assets/0485707c-6e02-41e0-be9d-212ded8794db)
+
+![{C74BCA00-03D9-4E69-B48C-E62928A4F546}](https://github.com/user-attachments/assets/19421fe6-6db5-4995-89cb-52399f3302a9)
