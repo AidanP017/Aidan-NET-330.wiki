@@ -32,3 +32,21 @@ Lastly, we configured FastEthernet0/1 to connect to the Vermont-ISP network.
 
 ![{A814E675-C38E-45AB-881C-5FE383241B87}](https://github.com/user-attachments/assets/5834474e-1f58-46cc-a3b3-6cfb46bc00bd)
 ***
+# Vermont-ISP Configuration
+Next, we configured the Vermont-ISP router first starting with the hostname.
+
+![{F07DC4B1-16C6-4DD9-9B25-9FF72E50C505}](https://github.com/user-attachments/assets/20217f66-ea78-4da7-a1a7-a96f6e48f333)
+
+We configured FastEthernet0/1 going towards the BTV Router.
+
+![{3EC7837F-30AD-478E-A58F-478CB556E6FF}](https://github.com/user-attachments/assets/f9b4d755-fbef-4749-b760-bd9e2c5dd791)
+
+Then we configured FastEthernet0/0 going towards the Pacific-ISP router.
+
+![{58B1B51F-CD08-4B96-B894-59E066016461}](https://github.com/user-attachments/assets/c12dc359-83a4-4be8-a8c0-ebf368489609)
+
+Lastly, we configured BGP by defining the AS for the router and establishing peers---those being the 192.168.1.2 and 192.168.2.2 addresses.
+
+![{FDAABE58-8A61-4AF9-BB41-91A9E855A6D7}](https://github.com/user-attachments/assets/62b52d68-3776-4e0b-bd16-9d2af17966a4)
+***
+# Pacific-ISP Configuration
