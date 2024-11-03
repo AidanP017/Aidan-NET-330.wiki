@@ -20,11 +20,15 @@ First, we set the default route of 0.0.0.0 0.0.0.0 to 192.168.2.1, which goes to
 
 ![{4237EE8C-B99A-43B0-8F58-6CEF6F04D3CA}](https://github.com/user-attachments/assets/47930da9-1331-4196-8863-89abced7d300)
 
-Then we ran the command ```default-information originate``` in the OSPF config to send the default route to the other routers in the area.
+Next, we ran the command ```default-information originate``` in the OSPF config to send the default route to the other routers in the area.
 
 ![{266A623A-27E4-4F70-ADF7-F89B62798C56}](https://github.com/user-attachments/assets/c2639ca6-7219-46b9-8ca0-cf3e2f7e5159)
 
-Lastly, we ran the command ```redistribute ospf 1``` in the BGP config to advertise all of the Foster network routes. **3033** refers to the AS number for the router.
+Then we ran the command ```redistribute ospf 1``` in the BGP config to advertise all of the Foster network routes. **3033** refers to the AS number for the router.
 
 ![{0B31F4EC-FC03-441D-90A0-CB27F82AE656}](https://github.com/user-attachments/assets/90e7fe3f-cdec-43fc-82fb-b3c4662b387c)
+
+Lastly, we configured FastEthernet0/1 to connect to the Vermont-ISP network.
+
+![{A814E675-C38E-45AB-881C-5FE383241B87}](https://github.com/user-attachments/assets/5834474e-1f58-46cc-a3b3-6cfb46bc00bd)
 ***
