@@ -50,3 +50,13 @@ Lastly, we configured BGP by defining the AS for the router and establishing pee
 ![{FDAABE58-8A61-4AF9-BB41-91A9E855A6D7}](https://github.com/user-attachments/assets/62b52d68-3776-4e0b-bd16-9d2af17966a4)
 ***
 # Pacific-ISP Configuration
+Then we configured the Pacific-ISP router in a similar manner to that of the [Vermont-ISP router.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-9%E2%80%902%3A-Build-a-Network-Challenge-2/_edit#vermont-isp-configuration)
+
+Here, the hostname was configured as well as the interfaces for FastEthernet0/0, 0/1, and Serial0/1/0 which correspond to the VermontISP-PacificISP, PacificISP-Partner Co., and PacificISP-Customer Co. networks, respectively.
+
+![{55A1D747-DC77-410A-9268-49251DC5D001}](https://github.com/user-attachments/assets/cd9f1f44-c018-4bdd-abc7-e189e1f18f02)
+
+Then we configured BGP for the router and established its peers---those being the 192.168.1.1, 192.168.3.2, and 192.168.4.2 addresses.
+
+![{C12F4C74-DDAB-470A-A32F-847F640447D7}](https://github.com/user-attachments/assets/6d6cb442-a1e3-4504-9938-519f31b3ebfb)
+***
