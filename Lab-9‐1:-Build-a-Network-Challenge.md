@@ -48,22 +48,43 @@ FastEthernet0/2 and 0/6 were assigned as access ports for VLANs 5 and 6, respect
 FastEthernet0/1 was assigned as an access port for VLAN 10 to connect to the BTV-Router.
 
 ![{62297673-4951-44F0-B715-9F465E5D567D}](https://github.com/user-attachments/assets/743b63b7-fc5a-416c-8396-7fa96347f4a3)
+
+OSPF routing was also configured for the networks in the VLANs. Running the command ```sh run``` should show its existence.
+
+![{A52D5DA9-2AC3-4B66-9CF4-30A81BE26857}](https://github.com/user-attachments/assets/28b6d565-449c-4e38-a94a-ba276dac7403)
 ***
 # Troubleshooting
-![{6B3E7702-FC59-48E6-BB95-27C10EF2C067}](https://github.com/user-attachments/assets/731c15d0-ca01-41bb-ac58-16268e749889)
+After attempting to establish connectivity between the User and Montreal laptops, I had to double check my configurations to make sure they were correct.
 
-![{7FA6436D-BDB9-4213-8F57-ED57CEF47003}](https://github.com/user-attachments/assets/bff8cbb2-8413-4fbb-8a18-d245ecaf9acb)
-
-Wrong port. Needed to be fa0/0, not fa0/1.
+The first thing that I noticed was that 172.16.10.1 was configured on FastEthernet0/1 instead of 0/0, the former of which is for a port on a separate network. So I fixed the configuration.
 
 ![{2A789D7A-93A5-4653-A515-7FA262552667}](https://github.com/user-attachments/assets/ac59bb1f-6fda-4f6c-8a05-7a9a4ab4de87)
 
-Removed IP address for vlan 1.
+I also found that the IP address on VLAN 10 was configured as the default gateway for the network (172.16.10.1) instead of being a separate IP. I changed it to 172.16.10.2 to avoid confusion.
+
+![{7EE24E97-6E25-4593-84F6-0818A9086892}](https://github.com/user-attachments/assets/e07812de-6f5e-44fe-8870-95431295595f)
+
+Lastly, I found that specifying VLAN 1 to be configured for the Montreal network (172.16.20.1) was not necessary and likely confusing the Burlington multi-layer switch for where to send packets. I removed the IP address configured for this VLAN.
 
 ![{2B377B1D-3894-4D4F-8F4E-9426DBAE667F}](https://github.com/user-attachments/assets/e195bdb8-2188-4555-aaf5-5cde1aec3de6)
+
+Then I rebooted all of the routers and switches into the workspace to ensure that the OSPF routing tables were fresh and updated.
+
+![{D2AC5101-FB1E-4A1C-9933-46A75C683460}](https://github.com/user-attachments/assets/c1178887-d7c8-45b8-8879-3a2c818befef)
+
+![{F9E7BECA-A819-43A6-9E79-6CAA301BBF31}](https://github.com/user-attachments/assets/c8b6b224-ee44-4b2f-b14d-787da5ba2231)
+***
+# Connectivity Testing
+From there, it should now have been possible to ping between the User and Montreal laptops.
+
+![{39409D66-AFB4-4628-843A-79C6739C9C97}](https://github.com/user-attachments/assets/40e3473f-90c6-44e3-a262-25ddbe829e83)
+ 
+In addition, running the command ```sh ip route``` on the Burlington and Montreal routers should output appropriate results.
 
 ![{E012B29C-FBF1-4718-ABF9-372EE229E6E6}](https://github.com/user-attachments/assets/e35b20b4-ecb0-46b1-b9be-6e48c2355bec)
 
 ![{8A4F8FFF-C8EA-4903-AE2C-C3CBEE025489}](https://github.com/user-attachments/assets/9d455d63-f1b2-4744-8939-1aabb64fda87)
 
-![{39409D66-AFB4-4628-843A-79C6739C9C97}](https://github.com/user-attachments/assets/40e3473f-90c6-44e3-a262-25ddbe829e83)
+I also ran this command on the Burlington multi-layer switch for further verification.
+
+![{BFA2BB32-A720-4A3F-B3F3-C1BDBF900F57}](https://github.com/user-attachments/assets/f71cddf8-4994-4efa-b32f-a86d3bb408c2)
