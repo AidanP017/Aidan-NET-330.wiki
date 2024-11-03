@@ -57,3 +57,13 @@ FastEthernet0/1 was assigned as an access port for VLAN 10 to connect to the BTV
 Wrong port. Needed to be fa0/0, not fa0/1.
 
 ![{2A789D7A-93A5-4653-A515-7FA262552667}](https://github.com/user-attachments/assets/ac59bb1f-6fda-4f6c-8a05-7a9a4ab4de87)
+
+Removed IP address for vlan 1.
+
+![{2B377B1D-3894-4D4F-8F4E-9426DBAE667F}](https://github.com/user-attachments/assets/e195bdb8-2188-4555-aaf5-5cde1aec3de6)
+
+![{E012B29C-FBF1-4718-ABF9-372EE229E6E6}](https://github.com/user-attachments/assets/e35b20b4-ecb0-46b1-b9be-6e48c2355bec)
+
+![{8A4F8FFF-C8EA-4903-AE2C-C3CBEE025489}](https://github.com/user-attachments/assets/9d455d63-f1b2-4744-8939-1aabb64fda87)
+
+![{39409D66-AFB4-4628-843A-79C6739C9C97}](https://github.com/user-attachments/assets/40e3473f-90c6-44e3-a262-25ddbe829e83)
