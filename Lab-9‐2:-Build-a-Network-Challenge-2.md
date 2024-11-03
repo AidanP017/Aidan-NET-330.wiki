@@ -68,3 +68,15 @@ We also advertised networks within the router's AS.
 
 ![{8774C23C-17EA-4FC1-947B-29ECB4AF459E}](https://github.com/user-attachments/assets/f785df2b-74d1-46f0-aa52-67920341e9a4)
 ***
+# Partner Co. Configuration
+Next we configured the Partner Co. router.
+
+FastEthernet0/0 corresponds to the PacificISP-Partner Co. network, while 0/1 corresponds to the Partner Co. network.
+
+![{72BC556F-AA28-4DD4-9B2E-E59D402DCE0E}](https://github.com/user-attachments/assets/aeb4e4e9-4da0-40f1-aaac-4b449e4750e7)
+
+Then we configured BGP for the router and established its peer---that being the 192.168.4.1 address. We also advertised the network within the router's AS---that being the 10.15.16.0 network.
+
+![{AC06F0C8-671C-4E6C-BBC9-8775EE196B05}](https://github.com/user-attachments/assets/120d5b61-955f-467e-a381-dc032ee0fdc2)
+***
+#
