@@ -45,3 +45,20 @@ Save the configuration on R2 before moving on.
 
 ![image](https://github.com/user-attachments/assets/694aa006-74a2-4d7c-8111-509802aba758)
 ***
+# Bonus Tasks
+Two bonus tasks were performed that involved the creation of two more extended ACLs on the R1 router.
+
+## Creation of Extended ACL for File Server on R1
+First, we created an extended ACL on R1 that would deny all access from the ISP (200.200.200.0/24) to the File Server host (192.168.20.210) and allow access from any other device.
+
+![image](https://github.com/user-attachments/assets/6a65b59b-2525-43b5-ac6a-ad524114f4a0)
+
+Then, we applied the ACL to outbound traffic on FastEthernet0/0 going towards the 192.168.20.0/24 network.
+
+![image](https://github.com/user-attachments/assets/bc19303a-117e-407e-b094-cdf40f75bbf5)
+
+If configured successfully, it should not be possible for the ISP router to access the File Server. However, all other traffic should be permitted.
+
+![image](https://github.com/user-attachments/assets/9cee42db-77fe-48c6-b009-a17323973cd1)
+
+##
