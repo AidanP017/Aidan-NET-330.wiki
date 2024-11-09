@@ -64,8 +64,21 @@ If configured successfully, it should not be possible for the ISP router to acce
 ## Creation of Extended ACL for Web Server on R1
 For the second extended ACL on R1, this would only allow web access to the Web Server on 192.168.20.201. Ports 80 and 443 are specified to permit HTTP and HTTPS connections to the Web Server from a browser.
 
-![image](https://github.com/user-attachments/assets/882059af-19b7-4fe8-a207-164efcde140e)
+![image](https://github.com/user-attachments/assets/aa699d44-3ecf-444f-9969-62fba48d11db)
 
-Then, we applied the ACL to outbound traffic on FastEthernet0/0 similar to the [first bonus task.](
+Then, we applied the ACL to outbound traffic on FastEthernet0/0 similar to the [first bonus task.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-11:-Cisco-Access-List#creation-of-extended-acl-for-file-server-on-r1)
 
 ![image](https://github.com/user-attachments/assets/098befc3-b93c-401f-9af2-a6c2b655e813)
+
+If configured successfully, it should not be possible to ping the Web Server from PCs in the workspace.
+
+![image](https://github.com/user-attachments/assets/2a429754-5e9f-44ca-b60a-07a86499062b)
+
+However, it should be possible for PCs to access the Web Server by accessing it in the browser.
+
+![image](https://github.com/user-attachments/assets/91f6d991-af67-4ca3-81da-34ca64c0267c)
+
+Make sure to save the configurations.
+
+![image](https://github.com/user-attachments/assets/c0a4bf10-365f-42dd-b43e-88d5fb873e47)
+***
