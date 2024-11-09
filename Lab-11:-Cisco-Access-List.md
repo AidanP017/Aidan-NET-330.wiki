@@ -87,7 +87,7 @@ Using the command ```show access-lists``` on the routers will allow you to see t
 ![image](https://github.com/user-attachments/assets/1ddf8669-c9a0-4759-b8a3-6c3dea24fbcd)
 ***
 # Troubleshooting
-Originally, I ran into an issue with the second bonus task. After creating the ACL, I was not able to ping the Web Server from the terminal of PCs as intended. However, I could not access the Web Server from the browser.
+Originally, I ran into an issue with the [second bonus task.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-11:-Cisco-Access-List#creation-of-extended-acl-for-web-server-on-r1) After creating the ACL, I was not able to ping the Web Server from the terminal of PCs as intended. However, I could not access the Web Server from the browser.
 
 I recalled that the order in which permissions and denials are defined in an ACL are very important; otherwise, you would have to restart the configuration process. I recreated the ACL with a different order with regards to permissions and denials. I specified the permissions for access to the Web Server through the browser first, then I denied access to all hosts. Finally, I allowed all other traffic to the Web Server. The final configuration looked like this:
 
