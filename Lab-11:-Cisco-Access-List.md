@@ -22,3 +22,26 @@ Save the configuration on R3 before moving on.
 
 ![image](https://github.com/user-attachments/assets/49a586f3-db12-41de-88eb-071ab7847c54)
 ***
+# Creation of the Extended ACL on R2
+Next, we created an extended ACL on the R2 router that would be used to block traffic originating from any device on the 192.168.10.0/24 network to access the 200.200.200.1 host. This ACL would also be applied for outbound traffic on the router's serial port of 0/0/0.
+
+In the screenshot below, an extended ACL named **EXTEND-1** is created on R2. It is configured to deny traffic from the 192.168.10.0/24 network to the host but permit all other traffic.
+
+![image](https://github.com/user-attachments/assets/6a38eeea-36ac-404b-ab04-a8f465b02202)
+
+Then, we applied the ACL as a filter on packets leaving R2 through the serial port of 0/0/0. Since this ACL is being applied for outbound, the word **out** will be specified at the end of the command below.
+
+![image](https://github.com/user-attachments/assets/b9ee56ed-4acf-46d4-9335-52412dd57cf4)
+
+If configured successfully, it should not be possible for PC1 to ping 200.200.200.1 due to traffic from the 192.168.10.0/24 network being filtered when the destination is 200.200.200.1.
+
+![image](https://github.com/user-attachments/assets/70309eb2-f50d-4178-b834-5943ca01504d)
+
+However, all other pings from PC1 should remain successful.
+
+![image](https://github.com/user-attachments/assets/a7f0db00-055a-4b8d-9410-ff1b239a5f8f)
+
+Save the configuration on R2 before moving on.
+
+![image](https://github.com/user-attachments/assets/694aa006-74a2-4d7c-8111-509802aba758)
+***
