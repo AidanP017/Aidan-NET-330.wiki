@@ -61,4 +61,11 @@ If configured successfully, it should not be possible for the ISP router to acce
 
 ![image](https://github.com/user-attachments/assets/9cee42db-77fe-48c6-b009-a17323973cd1)
 
-##
+## Creation of Extended ACL for Web Server on R1
+For the second extended ACL on R1, this would only allow web access to the Web Server on 192.168.20.201. Ports 80 and 443 are specified to permit HTTP and HTTPS connections to the Web Server from a browser.
+
+![image](https://github.com/user-attachments/assets/882059af-19b7-4fe8-a207-164efcde140e)
+
+Then, we applied the ACL to outbound traffic on FastEthernet0/0 similar to the [first bonus task.](
+
+![image](https://github.com/user-attachments/assets/098befc3-b93c-401f-9af2-a6c2b655e813)
