@@ -81,4 +81,16 @@ However, it should be possible for PCs to access the Web Server by accessing it 
 Make sure to save the configurations.
 
 ![image](https://github.com/user-attachments/assets/c0a4bf10-365f-42dd-b43e-88d5fb873e47)
+
+Using the command ```show access-lists``` on the routers will allow you to see the access lists that have been created and configured.
+
+![image](https://github.com/user-attachments/assets/1ddf8669-c9a0-4759-b8a3-6c3dea24fbcd)
 ***
+# Troubleshooting
+Originally, I ran into an issue with the second bonus task. After creating the ACL, I was not able to ping the Web Server from the terminal of PCs as intended. However, I could not access the Web Server from the browser.
+
+I recalled that the order in which permissions and denials are defined in an ACL are very important; otherwise, you would have to restart the configuration process. I recreated the ACL with a different order with regards to permissions and denials. I specified the permissions for access to the Web Server through the browser first, then I denied access to all hosts. Finally, I allowed all other traffic to the Web Server. The final configuration looked like this:
+
+![image](https://github.com/user-attachments/assets/e18d6902-ea6e-4efc-8220-d812397a80d9)
+
+Although the configurations in my previous attempt included the same commands, I entered in the "deny" commands before any of the "permit" commands. The ```permit ip any any``` is correct as the last command regardless, but I needed to permit access to the Web Server through the browser so that was established and then deny access from all hosts in any other form. This troubleshooting process fixed my configuration and allowed me to complete the task.
