@@ -48,3 +48,18 @@ Similar steps were performed to obtain an IPv6 configuration and verify connecti
 
 ![image](https://github.com/user-attachments/assets/66944612-f01e-4cec-917d-b87c7abc7448)
 ***
+# Configuring the VTEL ISP Router
+With the two internal networks configured, we next configured the external connections associated with them on the VTEL ISP router.
+
+IPv6 routing was first enabled on the router.
+
+![image](https://github.com/user-attachments/assets/4ce08ec8-4a0c-463a-a29d-f4f6869f6a0d)
+
+Then, we assigned an IP address to the port of FastEthernet0/0 through use of the "eui" shortcut, which sets the prefix and uses that MAC address for the host portion; like the auto-config process for the host interfaces but here is used on the router itself. The VTEL ISP prefix was used for this configuration.
+
+![image](https://github.com/user-attachments/assets/6eab2a14-a57a-47e1-a696-41ad1e375e1c)
+
+The command ```show ipv6 interface brief``` outside of **config** mode should show that the IPv6 address has been assigned.
+
+![image](https://github.com/user-attachments/assets/d30461cc-a18a-4e4e-8ea4-5e288e382d5c)
+***
