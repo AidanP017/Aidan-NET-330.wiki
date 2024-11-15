@@ -76,3 +76,20 @@ Rerun the ```show ipv6 interface brief``` command to verify that the IPv6 addres
 
 ![image](https://github.com/user-attachments/assets/d8af4d9f-06ed-43ca-9629-93a2c8373d15)
 ***
+# Configuring IPv6 RIP
+On all of the routers, RIP was enabled with a process number so the routes could be broadcasted.
+
+![image](https://github.com/user-attachments/assets/ab0c212e-eaa7-46d0-9771-bd706b16ee99)
+
+![image](https://github.com/user-attachments/assets/cd2bf6c5-05f1-45bd-9313-443ffcee0531)
+
+![image](https://github.com/user-attachments/assets/e2cac4a0-c0db-4497-acf3-0a08fc45ce79)
+
+Running the command ```show ipv6 route``` outside of **config** mode should show all of the networks on each of the routers.
+
+![image](https://github.com/user-attachments/assets/f9214f85-b125-4db8-b38e-fc6b4a384d85)
+
+![image](https://github.com/user-attachments/assets/4f578d06-e9e9-4d44-8b8c-f8ae243569e0)
+
+![image](https://github.com/user-attachments/assets/57229fd2-4a37-485d-b468-3d33d7e1d1da)
+***
