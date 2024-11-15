@@ -37,3 +37,14 @@ Pinging the host at 2620:e4:c000::1 should also succeed.
 # Configuring the Middlebury Router
 Next, we configured the Middlebury router in a similar manner to that of the [Champlain router.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-12%E2%80%901:-IPv6-in-Packet-Tracer#configuring-the-champlain-router)
 
+The process was largely the same except for using the Middlebury prefix and configuring it accordingly.
+
+![image](https://github.com/user-attachments/assets/9d5f79cb-e508-4a4b-b1c9-98a81c129cc9)
+***
+# Configuring the Middlebury Host Using SLACC
+Similar steps were performed to obtain an IPv6 configuration and verify connectivity on the Middlebury host.
+
+![image](https://github.com/user-attachments/assets/f4805450-854e-4984-bcfe-79db2b1fe849)
+
+![image](https://github.com/user-attachments/assets/66944612-f01e-4cec-917d-b87c7abc7448)
+***
