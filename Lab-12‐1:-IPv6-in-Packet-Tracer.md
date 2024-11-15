@@ -63,3 +63,16 @@ The command ```show ipv6 interface brief``` outside of **config** mode should sh
 
 ![image](https://github.com/user-attachments/assets/d30461cc-a18a-4e4e-8ea4-5e288e382d5c)
 ***
+# Configuring ISP on the Champlain and Middlebury Routers
+Next, we configured ISP on the Champlain and Middlebury routers to get IPv6 addresses.
+
+![image](https://github.com/user-attachments/assets/4051dbc5-84b7-46e0-877c-ae9339f0f1b0)
+
+![image](https://github.com/user-attachments/assets/436058bb-fc5e-4f88-b9b0-aeea1668e658)
+
+Rerun the ```show ipv6 interface brief``` command to verify that the IPv6 addresses have been assigned on both routers.
+
+![image](https://github.com/user-attachments/assets/f0a9d097-00eb-4e09-aad3-07605a45d944)
+
+![image](https://github.com/user-attachments/assets/d8af4d9f-06ed-43ca-9629-93a2c8373d15)
+***
