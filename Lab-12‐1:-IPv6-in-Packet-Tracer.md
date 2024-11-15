@@ -93,3 +93,9 @@ Running the command ```show ipv6 route``` outside of **config** mode should show
 
 ![image](https://github.com/user-attachments/assets/57229fd2-4a37-485d-b468-3d33d7e1d1da)
 ***
+# Connectivity Testing
+If everything was configured successfully, it should be possible to ping between the Champlain and Middlebury hosts via the command prompt.
+
+![image](https://github.com/user-attachments/assets/1783d7a8-5154-4af4-b50a-7c6f7fd2c26c)
+
+![image](https://github.com/user-attachments/assets/61ea1101-6aff-4ab8-a5b2-466841c1b6dc)
