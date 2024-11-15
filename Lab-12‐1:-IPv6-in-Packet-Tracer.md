@@ -23,3 +23,5 @@ Lastly, because IPv6 is not enabled by default due to Cisco not routing IPv6 tra
 
 ![image](https://github.com/user-attachments/assets/f2a15bae-41d8-4099-8c36-5613a0fb4dde)
 ***
+# Configuring the Middlebury Router
+Next, we configured the Middlebury router in a similar manner to that of the [Champlain router.](
