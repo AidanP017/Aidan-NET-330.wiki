@@ -60,3 +60,8 @@ For the access list, it is given a number of 101 (must be above 100) and permits
 ![image](https://github.com/user-attachments/assets/851a34c9-84a5-4628-94d3-a241d250deb0)
 
 ## ISAKMP Policy
+The first part of the IKE configuration will create an ISAKMP policy with the number "10" and the shared authentication key of "NET330". The encryption, key exchange, and DH methods were also configured in correspondence with Middlebury's public IP (140.230.18.0/24).
+
+![image](https://github.com/user-attachments/assets/53167a94-1619-4eb8-a2f5-0a4886c40e0c)
+
+## 
