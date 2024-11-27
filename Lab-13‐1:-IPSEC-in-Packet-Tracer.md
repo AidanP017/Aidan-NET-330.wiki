@@ -64,4 +64,18 @@ The first part of the IKE configuration will create an ISAKMP policy with the nu
 
 ![image](https://github.com/user-attachments/assets/53167a94-1619-4eb8-a2f5-0a4886c40e0c)
 
-## 
+## IPSEC Policy
+The IPSEC policy is set up to configure the parameters for the internal tunnel that will transfer data between the two networks.
+
+First, we created the transform-set "VPN-SET" using **esp-aes** and **esp-sha-hmac** as the cryptographic settings.
+
+![image](https://github.com/user-attachments/assets/125a120b-0c28-439f-a179-81333b8f5aca)
+
+Then, we created the crypto map "VPN-MAP" that binds all of the Phase 2 parameters together. The sequence number "10" is used and the map is identified as an **ipsec-isakmp** map.
+
+![image](https://github.com/user-attachments/assets/69ed5a46-3254-4ec3-b9f5-622099d223c5)
+
+After binding the crypto map to the outgoing interface, it should be set up.
+
+![image](https://github.com/user-attachments/assets/567b6313-2086-4799-ba47-1badf5785235)
+***
