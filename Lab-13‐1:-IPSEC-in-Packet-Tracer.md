@@ -14,27 +14,42 @@ The following assignments were used for the networks.
 # Configuring the Interfaces
 To start, we configured the appropriate interfaces for both networks.
 
-Champlain server:
+## Champlain Server
 
 ![image](https://github.com/user-attachments/assets/dacdf657-43de-471a-98c5-656cae271992)
 
-Middlebury server:
+## Middlebury Server
 
 ![image](https://github.com/user-attachments/assets/82b82e8e-f21f-48c1-95e3-d0dedfe3232e)
 
-Champlain router:
+## Champlain Router
 
 ![image](https://github.com/user-attachments/assets/e034e11d-8538-4946-a60d-324ee83b473b)
 
-![image](https://github.com/user-attachments/assets/dd4fdeae-b58c-467a-b72b-422b2615c507)
+![image](https://github.com/user-attachments/assets/6dd117a3-4a2c-4f44-b6a6-ac5b9575cf10)
 
+![image](https://github.com/user-attachments/assets/0281e241-5249-458a-935f-e9435b361652)
 
-Middlebury router:
+## Middlebury Router
 
 ![image](https://github.com/user-attachments/assets/e7615d3c-a6e8-4a02-bd9c-ad473fa1e6e1)
 
-![image](https://github.com/user-attachments/assets/e238b25f-30d8-445d-9d78-74aac2b27028)
+![image](https://github.com/user-attachments/assets/bb654937-dc56-48ec-921f-de83f80e68ca)
 
-VTEL ISP router:
+![image](https://github.com/user-attachments/assets/097bb4e2-6634-4083-a1a7-87b4e08b0746)
 
-![image](https://github.com/user-attachments/assets/1994ae6d-3298-45d4-9f55-2558168fe046)
+## VTEL ISP Router
+
+![image](https://github.com/user-attachments/assets/7ed80cb2-6c11-4adc-826e-3a21882ef163)
+
+## Connectivity Testing
+After configuring, it should be possible to ping between the Champlain and Middlebury routers based on their public IPs.
+
+![image](https://github.com/user-attachments/assets/1b20649f-7d09-49b6-8467-9eed7f5a7aad)
+
+![image](https://github.com/user-attachments/assets/cb876f83-32ec-4e98-be2e-7ec328756fba)
+
+![image](https://github.com/user-attachments/assets/8e44a4ce-d6f4-4e8d-b085-68ea9e7dafb3)
+***
+# Additional Configurations on the Champlain Router
+## Access List
