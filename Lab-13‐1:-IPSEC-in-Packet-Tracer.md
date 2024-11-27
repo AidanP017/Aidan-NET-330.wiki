@@ -90,4 +90,6 @@ The same additional configurations as the [Champlain router](https://github.com/
 
 ## IPSEC Policy
 ![image](https://github.com/user-attachments/assets/7ab19b4e-182d-4cb8-a2be-9a84feb9813a)
+
+![image](https://github.com/user-attachments/assets/641cb5cf-61a7-4260-95a6-0322055c4317)
 ***
