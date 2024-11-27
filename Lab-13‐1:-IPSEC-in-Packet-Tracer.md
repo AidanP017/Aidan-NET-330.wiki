@@ -52,4 +52,11 @@ After configuring, it should be possible to ping between the Champlain and Middl
 ![image](https://github.com/user-attachments/assets/8e44a4ce-d6f4-4e8d-b085-68ea9e7dafb3)
 ***
 # Additional Configurations on the Champlain Router
+Some additional configurations were made to the Champlain router including an access list, ISAKMP policy, and IPSEC policy.
+
 ## Access List
+For the access list, it is given a number of 101 (must be above 100) and permits traffic from the source address of 172.16.84.0/24 to the destination address of 192.168.25.0/24.
+
+![image](https://github.com/user-attachments/assets/851a34c9-84a5-4628-94d3-a241d250deb0)
+
+## ISAKMP Policy
