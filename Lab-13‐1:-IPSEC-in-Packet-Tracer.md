@@ -93,3 +93,9 @@ The same additional configurations as the [Champlain router](https://github.com/
 
 ![image](https://github.com/user-attachments/assets/641cb5cf-61a7-4260-95a6-0322055c4317)
 ***
+# Encryption Testing
+If everything was configured successfully, the command ```show crypto ipsec sa``` should show encrypted packets in the stats. This should result from pinging between the Champlain and Middlebury servers.
+
+![image](https://github.com/user-attachments/assets/4694a4d0-9943-43c6-b2f6-db68045039d8)
+
+![image](https://github.com/user-attachments/assets/629d3546-e16d-4141-aa7d-2c368d4ba124)
