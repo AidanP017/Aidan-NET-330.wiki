@@ -60,24 +60,34 @@ For the access list, it is given a number of 101 (must be above 100) and permits
 ![image](https://github.com/user-attachments/assets/851a34c9-84a5-4628-94d3-a241d250deb0)
 
 ## ISAKMP Policy
-The first part of the IKE configuration will create an ISAKMP policy with the number "10" and the shared authentication key of "NET330". The encryption, key exchange, and DH methods were also configured in correspondence with Middlebury's public IP (140.230.18.0/24).
+The first part of the IKE configuration will create an ISAKMP policy with the number "10" and the shared authentication key of "NET330". The encryption, key exchange, and DH methods were also configured in correspondence with Middlebury's public IP (140.230.18.1).
 
-![image](https://github.com/user-attachments/assets/53167a94-1619-4eb8-a2f5-0a4886c40e0c)
+![image](https://github.com/user-attachments/assets/c14db735-e92a-4746-9b3b-cafe65728d02)
 
 ## IPSEC Policy
 The IPSEC policy is set up to configure the parameters for the internal tunnel that will transfer data between the two networks.
 
 First, we created the transform-set "VPN-SET" using **esp-aes** and **esp-sha-hmac** as the cryptographic settings.
 
-![image](https://github.com/user-attachments/assets/125a120b-0c28-439f-a179-81333b8f5aca)
+![image](https://github.com/user-attachments/assets/05dfcb85-8373-40c2-945a-bde7bcd7a80d)
 
 Then, we created the crypto map "VPN-MAP" that binds all of the Phase 2 parameters together. The sequence number "10" is used and the map is identified as an **ipsec-isakmp** map.
 
-![image](https://github.com/user-attachments/assets/69ed5a46-3254-4ec3-b9f5-622099d223c5)
+![image](https://github.com/user-attachments/assets/c09a2a7f-128d-4cca-ba53-ac651ae7fc00)
 
 After binding the crypto map to the outgoing interface, it should be set up.
 
 ![image](https://github.com/user-attachments/assets/567b6313-2086-4799-ba47-1badf5785235)
 ***
 # Additional Configurations on the Middlebury Router
-The same additional configurations as the (Champlain router)[] were made on the Middlebury router, but addresses and other settings were reflected where necessary.
+The same additional configurations as the [Champlain router](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-13%E2%80%901:-IPSEC-in-Packet-Tracer#additional-configurations-on-the-champlain-router) were made on the Middlebury router, but addresses and other settings were reflected where necessary.
+
+## Access List
+![image](https://github.com/user-attachments/assets/4d69d555-ac79-40de-89b8-edfa739913d1)
+
+## ISAKMP Policy
+![image](https://github.com/user-attachments/assets/c98904f3-a917-4ee1-9f04-19f38cd11269)
+
+## IPSEC Policy
+![image](https://github.com/user-attachments/assets/7ab19b4e-182d-4cb8-a2be-9a84feb9813a)
+***
