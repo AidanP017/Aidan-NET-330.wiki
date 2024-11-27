@@ -79,3 +79,5 @@ After binding the crypto map to the outgoing interface, it should be set up.
 
 ![image](https://github.com/user-attachments/assets/567b6313-2086-4799-ba47-1badf5785235)
 ***
+# Additional Configurations on the Middlebury Router
+The same additional configurations as the (Champlain router)[] were made on the Middlebury router, but addresses and other settings were reflected where necessary.
