@@ -98,4 +98,8 @@ If everything was configured successfully, the command ```show crypto ipsec sa``
 
 ![image](https://github.com/user-attachments/assets/4694a4d0-9943-43c6-b2f6-db68045039d8)
 
+![image](https://github.com/user-attachments/assets/35c06606-3416-4821-8507-b224f8b6a61c)
+
+![image](https://github.com/user-attachments/assets/812cdaf0-e500-41ac-9932-53e276e50bbd)
+
 ![image](https://github.com/user-attachments/assets/629d3546-e16d-4141-aa7d-2c368d4ba124)
