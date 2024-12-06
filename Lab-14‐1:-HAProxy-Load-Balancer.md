@@ -123,3 +123,18 @@ In a browser, navigate to the Apache servers and specify port 8008 in the search
 ![image](https://github.com/user-attachments/assets/ab5f79f7-4778-410f-a2dc-fb3705ba009e)
 ***
 ## Updating the HTTP Checks to Look for a Specific URL
+Lastly, we updated the HTTP checks to look for a specific URL, in this case **index.html**.
+
+The backend configuration in **haproxy.cfg** was edited like so.
+
+![image](https://github.com/user-attachments/assets/21063fb4-6254-4e34-a24f-fbe45693c128)
+
+The last line will tell HAProxy to use a HEAD request for **index.html** and send it using the HTTP/1.1 protocol. The ```host:localhost``` header is included since virtual hosts are being used with Apache.
+
+When done, save the file and restart HAProxy. Then rerun the command ```tail -f /var/log/haproxy.log``` and rename the **index.html** files on both Apache servers.
+
+Example: ```mv index.html check.html```
+
+If done correctly, a Layer 7 Down message should show up for both servers in the log. Changing the names of the HTML files back to **index.html** should restore the status of the Apache servers and show a Layer 7 Up message for them in the log.
+
+![image](https://github.com/user-attachments/assets/de4ddfd9-afae-400b-b5b0-57c3350741fa)
