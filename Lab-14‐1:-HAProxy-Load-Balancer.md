@@ -79,3 +79,14 @@ Refresh the browser with the IP address of the HAProxy VM in the search bar. The
 
 ![image](https://github.com/user-attachments/assets/b4e4a067-8ac7-4b3c-bab4-260c4c2fd777)
 ***
+# Configuration of Health Checks
+## Enabling Health Checks for the Backend Servers
+Then, health checks were enabled for the backend servers.
+
+Edit the **haproxy.cfg** file and add the word **check** after the server definitions.
+
+![image](https://github.com/user-attachments/assets/2aec218f-acf7-4590-9a6d-3ceaa13b3d5a)
+
+Save the file and restart HAProxy.
+***
+## Testing Health Checks for Down Servers
