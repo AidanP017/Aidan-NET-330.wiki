@@ -18,3 +18,7 @@ Aidan-Server 1 (on Server 1)
 Aidan-Server 2 (on Server 2)
 ```
 
+Then, start the Apache servers using the command ```systemctl start httpd``` and verify that both servers can be reached in a browser before proceeding.
+
+![image](https://github.com/user-attachments/assets/6cae36c1-cfbc-4fb6-a7ff-154c7bea24e2)
+***
