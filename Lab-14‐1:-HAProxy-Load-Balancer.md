@@ -38,3 +38,16 @@ Edit **haproxy.cfg** in the **/etc/haproxy** directory to include the following.
 These three lines of text will create a VIP for a server pool call **web-srv-pool-1**, have the pool use the HAProxy VM's IP address and port 80, and define the group name for the backend servers, respectively.
 ***
 ## Backend Configuration
+For the backend configuration, enter the following.
+
+![image](https://github.com/user-attachments/assets/cd13b53d-c9da-4442-8acc-5c828a8f9f81)
+
+These four lines of text will create the backend group, use the RoundRobin method for load balancing, and specify the names and IP addresses on port 80 associated with the two Apache servers, respectively.
+
+Save the file and restart HAProxy. Make sure that it is running.
+
+```
+systemctl restart haproxy
+systemctl status haproxy
+```
+***
