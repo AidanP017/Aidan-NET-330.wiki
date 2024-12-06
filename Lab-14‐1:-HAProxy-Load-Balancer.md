@@ -22,3 +22,8 @@ Then, start the Apache servers using the command ```systemctl start httpd``` and
 
 ![image](https://github.com/user-attachments/assets/6cae36c1-cfbc-4fb6-a7ff-154c7bea24e2)
 ***
+## HAProxy VM Setup
+On the HAProxy VM, obtain an IP address using ```dhclient```.
+
+Then verify that the two Apache servers can be pinged before continuing.
+***
