@@ -90,3 +90,11 @@ Edit the **haproxy.cfg** file and add the word **check** after the server defini
 Save the file and restart HAProxy.
 ***
 ## Testing Health Checks for Down Servers
+Rerun the ```tail -f /var/log/haproxy.log``` command and shut down Server 2. The log should show a "server2 is DOWN" message. Only Server 1's page should show up when connecting to the frontend server in the browser.
+
+Now restart Server 2 remembering to reobtain an IP address and start Apache. The log should now show a "server 2 is UP" message.
+
+![image](https://github.com/user-attachments/assets/f00a8f72-2a6b-42bd-94be-8ba3dfaf032a)
+
+Doing the same process but with Apache on Server 2 should yield similar results.
+***
