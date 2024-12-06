@@ -21,6 +21,8 @@ Aidan-Server 2 (on Server 2)
 Then, start the Apache servers using the command ```systemctl start httpd``` and verify that both servers can be reached in a browser before proceeding.
 
 ![image](https://github.com/user-attachments/assets/6cae36c1-cfbc-4fb6-a7ff-154c7bea24e2)
+
+![image](https://github.com/user-attachments/assets/1054f2d9-f244-4415-bdd6-f6f031a269c7)
 ***
 ## HAProxy VM Setup
 On the HAProxy VM, obtain an IP address using ```dhclient```.
@@ -50,4 +52,11 @@ Save the file and restart HAProxy. Make sure that it is running.
 systemctl restart haproxy
 systemctl status haproxy
 ```
+***
+## Testing the Connection
+In a browser, browse to the IP address of the HAProxy VM. It should switch between the pages for both Apache servers when refreshing the page.
+
+![image](https://github.com/user-attachments/assets/b0cba81d-6c36-41c5-ab8d-9b2bdf835495)
+
+![image](https://github.com/user-attachments/assets/1ce93d81-c88d-413d-a51d-a9770028dc49)
 ***
