@@ -60,3 +60,21 @@ In a browser, browse to the IP address of the HAProxy VM. It should switch betwe
 
 ![image](https://github.com/user-attachments/assets/1ce93d81-c88d-413d-a51d-a9770028dc49)
 ***
+# Enable HAProxy Logging
+Next, we configured **rsyslog** to log HAProxy info to **/var/log/haproxy.log**.
+
+Edit **/etc/rsyslog.conf** to look like the following.  
+
+![image](https://github.com/user-attachments/assets/6734066b-8df5-455c-bb8f-a610f21b21a8)
+
+![image](https://github.com/user-attachments/assets/be1d0e7d-c9a9-490e-beb3-930085235a55)
+
+Save the file and restart the service.
+
+```systemctl restart rsyslog```
+***
+## Testing the Connection
+Refresh the browser with the IP address of the HAProxy VM in the search bar. Then run the command ```tail -f /var/log/haproxy.log``` on the HAProxy VM. Access to the site should be logged and show RoundRobin connection attempts.
+
+![image](https://github.com/user-attachments/assets/b4e4a067-8ac7-4b3c-bab4-260c4c2fd777)
+***
