@@ -61,6 +61,7 @@ In a browser, browse to the IP address of the HAProxy VM. It should switch betwe
 ![image](https://github.com/user-attachments/assets/1ce93d81-c88d-413d-a51d-a9770028dc49)
 ***
 # Enable HAProxy Logging
+## Configuring rsyslog
 Next, we configured **rsyslog** to log HAProxy info to **/var/log/haproxy.log**.
 
 Edit **/etc/rsyslog.conf** to look like the following.  
