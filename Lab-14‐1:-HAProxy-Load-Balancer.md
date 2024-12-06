@@ -98,3 +98,27 @@ Now restart Server 2 remembering to reobtain an IP address and start Apache. The
 
 Doing the same process but with Apache on Server 2 should yield similar results.
 ***
+# Additional HAProxy Configurations
+## Changing the Apache Server Ports from 80 to 8008
+Navigate to **/etc/httpd/conf/httpd.conf** on Server 1 and 2 and change the listening port to 8008.
+
+![image](https://github.com/user-attachments/assets/e913c1a7-95aa-412a-a7d3-f48e914a9c86)
+
+On the HAProxy VM, edit the **haproxy.cfg** file and change the port numbers like so.
+
+![image](https://github.com/user-attachments/assets/7941d4db-0226-4a31-a5dd-b9e4a242836d)
+
+Then update the firewall on the Apache servers to allow port 8008.
+
+![image](https://github.com/user-attachments/assets/0ea21a4a-60c8-4151-a2d8-f339ca2f7265)
+
+Remember to apply the changes to the firewall on both Apache servers and restart it.
+
+```firewall-cmd --reload```
+
+In a browser, navigate to the Apache servers and specify port 8008 in the search. The page should load successfully for both servers.
+
+![image](https://github.com/user-attachments/assets/fbf0d2b1-ebb1-4f5a-9f6b-4558b8af2f4a)
+
+![image](https://github.com/user-attachments/assets/ab5f79f7-4778-410f-a2dc-fb3705ba009e)
+***
