@@ -27,3 +27,14 @@ On the HAProxy VM, obtain an IP address using ```dhclient```.
 
 Then verify that the two Apache servers can be pinged before continuing.
 ***
+# Configuration of Load Balancing on HAProxy VM
+## Frontend Configuration
+For this lab, the IP address of the HAProxy VM will be the Virtual IP (VIP).
+
+Edit **haproxy.cfg** in the **/etc/haproxy** directory to include the following.
+
+![image](https://github.com/user-attachments/assets/984fe0cb-4d3e-49d8-a2f6-68354897e0da)
+
+These three lines of text will create a VIP for a server pool call **web-srv-pool-1**, have the pool use the HAProxy VM's IP address and port 80, and define the group name for the backend servers, respectively.
+***
+## Backend Configuration
