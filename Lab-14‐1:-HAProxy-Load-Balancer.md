@@ -122,3 +122,4 @@ In a browser, navigate to the Apache servers and specify port 8008 in the search
 
 ![image](https://github.com/user-attachments/assets/ab5f79f7-4778-410f-a2dc-fb3705ba009e)
 ***
+## Updating the HTTP Checks to Look for a Specific URL
