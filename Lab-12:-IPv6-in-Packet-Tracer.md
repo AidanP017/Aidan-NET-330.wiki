@@ -35,7 +35,7 @@ Pinging the host at 2620:e4:c000::1 should also succeed.
 ![image](https://github.com/user-attachments/assets/0260c2bb-0853-428d-b7f3-97a7006cc848)
 ***
 # Configuring the Middlebury Router
-Next, we configured the Middlebury router in a similar manner to that of the [Champlain router.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-12%E2%80%901:-IPv6-in-Packet-Tracer#configuring-the-champlain-router)
+Next, we configured the Middlebury router in a similar manner to that of the [Champlain router.](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-12:-IPv6-in-Packet-Tracer#configuring-the-champlain-router)
 
 The process was largely the same except for using the Middlebury prefix and configuring it accordingly.
 
