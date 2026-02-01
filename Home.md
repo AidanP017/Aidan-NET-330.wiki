@@ -45,4 +45,34 @@ This wiki covers Network Design (NET-330). This course examines the basic princi
 
 ### Week 7: Hardware
 
-[
+[Lab 7: Class Hardware Lab](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-7:-Class-Hardware-Lab)
+
+### Week 8: Open Shortest Path First (OSPF)
+
+[Lab 8‐1A: OSPF Class Hardware Lab](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-8%E2%80%901A:-OSPF-Class-Hardware-Lab)
+
+[Lab 8‐1B: OSPF in Packet Tracer](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-8%E2%80%901B:-OSPF-in-Packet-Tracer#assignments)
+
+### Week 9: Border Gateway Protocol (BGP)
+
+[Lab 9: BGP Hardware Lab](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-9:-BGP-Hardware-Lab)
+
+[Lab 9‐1: Build a Network Challenge](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-9%E2%80%901:-Build-a-Network-Challenge)
+
+[Lab 9‐2: Build a Network Challenge 2](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-9%E2%80%902:-Build-a-Network-Challenge-2)
+
+### Week 11: Network Zoning
+
+[Lab 11: Cisco Access List](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-11:-Cisco-Access-List)
+
+### Week 12: Internet Protocol Version 6 (IPv6)
+
+[Lab 12: IPv6 in Packet Tracer](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-12:-IPv6-in-Packet-Tracer)
+
+### Week 13: Virtual Private Networks (VPNs)
+
+[Lab 13: IPSEC in Packet Tracer](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-13:-IPSEC-in-Packet-Tracer)
+
+### Week 14: Load Balancing
+
+[Lab 14: HAProxy Load Balancer](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-14:-HAProxy-Load-Balancer)
