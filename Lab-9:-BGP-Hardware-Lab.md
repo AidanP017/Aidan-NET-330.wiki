@@ -9,7 +9,7 @@ The following table was used for configurations.
 | Vermont-ISP to Burlington-BTV | 192.168.2.1/30  | 255.255.255.252 |
 ***
 # Consoling Into Switch
-Reference the associated section from [Lab 4-1](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-4%E2%80%901:-Small-Enterprise-Class-Lab#consoling-into-switch) to console into the switch using PuTTY.
+Reference the associated section from [Lab 4](https://github.com/AidanP017/Aidan-NET-330/wiki/Lab-4:-Small-Enterprise-Class-Lab) to console into the switch using PuTTY.
 ***
 # Clearing Previous Configurations
 After consoling into the router, we first cleared any instances of previous configurations.
